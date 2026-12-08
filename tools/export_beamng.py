@@ -41,12 +41,12 @@ import kn5io
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVEL = 'techspeed_velopark'
 # AC's surface keys, from the start of a physics mesh's name, as BeamNG ground models
-GROUND = {'ROAD': 'ASPHALT', 'GRASS': 'VELOPARK_GRASS', 'KERB': 'RUMBLE_STRIP', 'SAND': 'SAND', 'GRAVEL': 'GRAVEL',
+GROUND = {'ROAD': 'ASPHALT', 'GRASS': 'TRACK_GRASS', 'KERB': 'RUMBLE_STRIP', 'SAND': 'SAND', 'GRAVEL': 'GRAVEL',
           'WALL': 'ASPHALT', 'PIT': 'ASPHALT', 'TREE': 'WOOD'}
 # the level's own ground models (levels/<level>/groundModels/*.json): BeamNG's GRASS is a soft
 # layer 5 cm deep that wheels sink into, which hides half a kart's tyre; this is BeamNG's grass
 # with a layer of 1 cm
-GROUND_MODELS = {'VELOPARK_GRASS': {
+GROUND_MODELS = {'TRACK_GRASS': {
     'staticFrictionCoefficient': 0.61, 'slidingFrictionCoefficient': 0.65, 'hydrodynamicFriction': 0.005,
     'stribeckVelocity': 4, 'strength': 1, 'roughnessCoefficient': 0.43,
     'fluidDensity': 8000, 'flowConsistencyIndex': 1500, 'flowBehaviorIndex': 0.7, 'dragAnisotropy': 0,

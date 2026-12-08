@@ -1,6 +1,6 @@
 # Surroundings
 
-What lies round the track, 3 km by 3 km (AC's x and z from -1500 to 1500, round the origin), for reference: what could be added round the circuit (trees, roads, fields, water) until the far terrain is made. Made by [tools/surroundings.py](../../surroundings.py); its docstring has the details. Only the pictures ship, as the far ground's texture (`tools/far_ground.py`).
+What lies round the track, 3 km by 3 km (AC's x and z from -1500 to 1500, round the origin), for reference: what could be added round the circuit (trees, roads, fields, water) until the far terrain is made. Made by [tools/surroundings.py](../../surroundings.py); its docstring has the details. None of it ships: the far land past the map (the terrain's `far`) is painted from `far_middle.jpg` and `far_outer.jpg` below, and only what the build paints ships.
 
 | File | What it is |
 |---|---|
@@ -9,6 +9,8 @@ What lies round the track, 3 km by 3 km (AC's x and z from -1500 to 1500, round 
 | `relief.png` | Every height there is, from both folders, coloured from low to high with a contour every 2 m, at a metre a pixel to lay over `surroundings.jpg`. |
 | `osm_<date>.json` | OpenStreetMap's roads, buildings, land use, woods and water over the 3 km. The area is sparsely mapped: 145 roads and tracks, 20 buildings, 3 natural areas. |
 | `tiles/` | The raw pictures, kept out of git (about 110 MB): `python tools/surroundings.py photo` lays them again, or fetches them if they are missing. |
+| `far_heights_30m.json`, `far_heights_100m.json` | The far land's heights (the terrain's `far`), from AWS Terrain Tiles: every 30 m out to 4 km and every 100 m out to 16.5 km, but where a finer file has them, moved down 1.67 m to Google's heights here. Made by the editor's `scripts/far-land.mjs`. |
+| `far_middle.jpg`, `far_outer.jpg`, `.json` | The far land's pictures, Esri World Imagery as it was on 28 March 2024 (Wayback release 13968: today's shows the May 2024 flood): 2 m a pixel out to 4 km, 8 m a pixel out to 16 km. Only what the build paints from them ships (`source/textures/FarGround*.jpg`). Made by the same script. |
 
 ## 2026-11-11
 

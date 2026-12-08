@@ -1,6 +1,6 @@
 """Draw the track from above with the name of every road and kerb on it, to talk about them by
 name: python tools/track_map.py [out.png]. Reads the Assetto Corsa build in build/ac (python
-the Top Race Editor builds it), x to the left and z up, as it lies on the ground."""
+the Top Race Editor builds it), north up, as it lies on the ground (tools/compass.py)."""
 import os, sys
 
 import numpy as np
@@ -9,6 +9,7 @@ from shapely.geometry import Polygon
 from shapely.ops import unary_union
 
 import kn5io
+from compass import NorthUp
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRACK = os.path.join(ROOT, 'build', 'ac', 'content', 'tracks', 'techspeed_velopark')
@@ -77,10 +78,10 @@ def main(out):
                     roads.append((n, t))
     pad = np.zeros((0, 3, 2))
     every = np.concatenate([t for _, t in roads] + [t for _, t in paving])
-    lo, hi = every.reshape(-1, 2).min(0) - 10, every.reshape(-1, 2).max(0) + 10
-    W, H = ((hi - lo) * SCALE).astype(int) + (0, 120)
-    # x runs left and z up, so the track lies as it does on the ground
-    P = lambda q: [(float((hi[0] - x) * SCALE), float((hi[1] - z) * SCALE) + 120) for x, z in q]
+    # north up, as the track lies on the ground; a band of 120 pixels over it for the title
+    frame = NorthUp.over(every, 10, SCALE, offset=(0, 120), extra=(0, 120))
+    W, H = frame.size
+    P = frame.pxs
     im = Image.new('RGB', (int(W), int(H)), GRASS)
     d = ImageDraw.Draw(im)
     for t in pad:
@@ -118,7 +119,7 @@ def main(out):
     d.rectangle((0, 0, W, 110), fill='white')
     d.text((20, 14), 'Techspeed Velopark: roads and kerbs by name', font=font(30, True), fill=(20, 20, 20))
     d.text((20, 58), 'Roads are the 1ROAD_ meshes of track.kn5 (R17 = 1ROAD_17); kerbs are the 1ROAD_KERB_ meshes of '
-                     'track_kerbs.kn5, by their road and number (17.3 = 1ROAD_KERB_E_17_3), as the editor builds them. x runs left, z up.',
+                     'track_kerbs.kn5, by their road and number (17.3 = 1ROAD_KERB_E_17_3), as the editor builds them. North up.',
            font=font(17), fill=(60, 60, 60))
     x = 20
     for col, what in [(ROAD, 'road'), (PAVING, 'paving')] + [KERBS[k] for k in KERBS if any(m == k for _, m, _ in kerb_shapes)]:

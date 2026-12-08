@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- The land round the track out to the horizon, so it no longer ends at the edge from up high.
+- BeamNG.drive: TV cameras in the races, as in Assetto Corsa's replays.
+- Techspeed's own logo and lettering on the banner, the pit building's signs and the start gantry's board.
+- The Techspeed logo for the track in Assetto Corsa and Content Manager, and on rFactor 2's loading screens.
+- Fuller, more real trees: eucalyptus with drooping leaves, broad leaf trees with rounded crowns.
+- BeamNG.drive: grass grows on the ground round the track.
+- BeamNG.drive: the map and the compass point to the real north.
+- Assetto Corsa: no crash loading the 1000 with Custom Shaders Patch 0.2.
+
 ## 0.8.5
 
 - Renamed to Techspeed Velopark, the kart track's own name: delete the old `techspeed_fueltech_velopark` folder (Assetto Corsa, rFactor 2) and `techspeed_fueltech_velopark_beamng.zip` when you update.

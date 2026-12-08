@@ -372,33 +372,44 @@ def banner_texture():
     d.rectangle((320, 24, 600, 232), fill=(246, 246, 246))
     d.ellipse((400, 40, 520, 216), fill=(245, 196, 30))
     d.text((460, 128), 'K', fill=(40, 120, 60), font=font(130), anchor='mm')
-    # the logo: an orange and red swoosh either side, the name between
-    for x0, flip in ((640, 1), (1980, -1)):
-        pts = [(x0, 200), (x0 + flip * 240, 60), (x0 + flip * 300, 70), (x0 + flip * 70, 205)]
-        d.polygon(pts, fill=(226, 92, 38))
-        d.polygon([(x0 + flip * 30, 215), (x0 + flip * 300, 92), (x0 + flip * 320, 100), (x0 + flip * 80, 222)], fill=(170, 30, 30))
-    d.text((1310, 112), 'TECHSPEED', fill=(250, 250, 250), font=font(150), anchor='mm')
-    d.text((1310, 212), 'CIRCUITOS DE KART', fill=(220, 220, 225), font=font(40), anchor='mm')
-    return img
+    # the logo (techspeed_brand.py): the red T on a white tile, as the site's icon, then TECHSPEED in its wordmark's
+    # face with CIRCUITOS DE KART under it
+    import techspeed_brand as brand
+    img = img.convert('RGBA')
+    tile = Image.new('L', (208, 208), 0)
+    ImageDraw.Draw(tile).rounded_rectangle((0, 0, 207, 207), 22, fill=255)
+    img.paste(Image.new('RGBA', (208, 208), (246, 246, 246, 255)), (640, 24), tile)
+    img.alpha_composite(brand.t_logo(208), (640, 24))
+    cx = (880 + 2010) / 2
+    mark = brand.fit(lambda h: brand.wordmark(h, (250, 250, 250), registered=True), 2010 - 880, 92)
+    img.alpha_composite(mark, (int(cx - mark.width / 2), 44))
+    sub = brand.subline('CIRCUITOS DE KART', 40, (220, 220, 225))
+    img.alpha_composite(sub, (int(cx - sub.width / 2), 172))
+    return img.convert('RGB')
 
 
 def pit_signs_texture():
-    """The pit building's signs, 4 wide to 1 high each: Techspeed on the top half, "curta VENCER"
-    on the bottom, white on charcoal with the orange and red swoosh."""
+    """The pit building's signs, 4 wide to 1 high each: Techspeed on the top half (the red T on a white tile and
+    TECHSPEED in its wordmark's face, techspeed_brand.py), "curta VENCER" on the bottom, white on charcoal with the
+    orange and red swoosh."""
     from PIL import ImageDraw
+    import techspeed_brand as brand
     W, H = 1024, 512
-    img = Image.new('RGB', (W, H), (34, 34, 38))
+    img = Image.new('RGBA', (W, H), (34, 34, 38, 255))
     d = ImageDraw.Draw(img)
-    for y0, words in ((0, (('TECHSPEED', 118),)), (256, (('curta', 46), ('VENCER', 110)))):
-        for x0, flip in ((24, 1), (W - 24, -1)):
-            d.polygon([(x0, y0 + 220), (x0 + flip * 150, y0 + 60), (x0 + flip * 190, y0 + 66), (x0 + flip * 48, y0 + 226)], fill=(226, 92, 38))
-            d.polygon([(x0 + flip * 20, y0 + 236), (x0 + flip * 190, y0 + 92), (x0 + flip * 204, y0 + 100), (x0 + flip * 56, y0 + 242)], fill=(170, 30, 30))
-        if len(words) == 1:
-            d.text((W // 2, y0 + 128), words[0][0], fill=(250, 250, 250), font=sign_font(words[0][1]), anchor='mm')
-        else:
-            d.text((W // 2 - 150, y0 + 62), words[0][0], fill=(230, 230, 232), font=sign_font(words[0][1]), anchor='mm')
-            d.text((W // 2, y0 + 150), words[1][0], fill=(250, 250, 250), font=sign_font(words[1][1]), anchor='mm')
-    return img
+    tile = Image.new('L', (176, 176), 0)
+    ImageDraw.Draw(tile).rounded_rectangle((0, 0, 175, 175), 18, fill=255)
+    img.paste(Image.new('RGBA', (176, 176), (246, 246, 246, 255)), (40, 40), tile)
+    img.alpha_composite(brand.t_logo(176), (40, 40))
+    mark = brand.fit(lambda h: brand.wordmark(h, (250, 250, 250)), W - 256 - 40, 70)
+    img.alpha_composite(mark, (int((256 + W - 40) / 2 - mark.width / 2), int(128 - mark.height / 2)))
+    y0 = 256
+    for x0, flip in ((24, 1), (W - 24, -1)):
+        d.polygon([(x0, y0 + 220), (x0 + flip * 150, y0 + 60), (x0 + flip * 190, y0 + 66), (x0 + flip * 48, y0 + 226)], fill=(226, 92, 38))
+        d.polygon([(x0 + flip * 20, y0 + 236), (x0 + flip * 190, y0 + 92), (x0 + flip * 204, y0 + 100), (x0 + flip * 56, y0 + 242)], fill=(170, 30, 30))
+    d.text((W // 2 - 150, y0 + 62), 'curta', fill=(230, 230, 232), font=sign_font(46), anchor='mm')
+    d.text((W // 2, y0 + 150), 'VENCER', fill=(250, 250, 250), font=sign_font(110), anchor='mm')
+    return img.convert('RGB')
 
 
 def timing_texture():

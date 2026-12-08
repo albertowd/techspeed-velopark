@@ -72663,6 +72663,124 @@
       "joins": 30.089
      }
     },
+    "cameras": [
+     {
+      "name": "Race control",
+      "x": -49.2,
+      "z": 80.5,
+      "height": 4.734,
+      "from": 0.0,
+      "locked": true
+     },
+     {
+      "name": "Turn 1",
+      "x": -60.388,
+      "z": 162.337,
+      "height": 3.18,
+      "from": 34.0
+     },
+     {
+      "name": "Turn 2",
+      "x": -56.283,
+      "z": 220.71,
+      "height": 2.672,
+      "from": 108.5
+     },
+     {
+      "name": "Turn 3",
+      "x": -48.93,
+      "z": 245.312,
+      "height": 5.996,
+      "from": 160.0
+     },
+     {
+      "name": "Before turn 4",
+      "x": -18.121,
+      "z": 238.661,
+      "height": 2.912,
+      "from": 236.6
+     },
+     {
+      "name": "Turn 4",
+      "x": 26.581,
+      "z": 275.323,
+      "height": 5.993,
+      "from": 277.1
+     },
+     {
+      "name": "Before turn 5",
+      "x": -14.505,
+      "z": 275.484,
+      "height": 3.211,
+      "from": 378.5
+     },
+     {
+      "name": "Before turn 5",
+      "x": -55.065,
+      "z": 274.678,
+      "height": 6.507,
+      "from": 422.6
+     },
+     {
+      "name": "Before turn 5",
+      "x": -98.284,
+      "z": 305.756,
+      "height": 4.029,
+      "from": 463.1
+     },
+     {
+      "name": "Turn 5",
+      "x": -136.521,
+      "z": 269.601,
+      "height": 6.059,
+      "from": 507.1
+     },
+     {
+      "name": "Turn 6",
+      "x": -127.29,
+      "z": 219.243,
+      "height": 2.943,
+      "from": 601.1
+     },
+     {
+      "name": "Judges' tower",
+      "x": -168.3,
+      "z": 160.5,
+      "height": 6.192,
+      "from": 653.1,
+      "locked": true
+     },
+     {
+      "name": "Turn 8",
+      "x": -123.257,
+      "z": 152.685,
+      "height": 3.105,
+      "from": 705.1
+     },
+     {
+      "name": "Race control",
+      "x": -49.2,
+      "z": 80.5,
+      "height": 4.734,
+      "from": 765.6,
+      "locked": true
+     },
+     {
+      "name": "Turn 10",
+      "x": -106.391,
+      "z": 64.076,
+      "height": 3.228,
+      "from": 799.6
+     },
+     {
+      "name": "Start grid",
+      "x": -81.277,
+      "z": 104.7,
+      "height": 4.689,
+      "from": 865.7,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_1500": {
@@ -74302,6 +74420,171 @@
       "joins": 1421.827
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -21.748,
+      "z": 103.524,
+      "height": 5.753,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 20.0,
+      "locked": true
+     },
+     {
+      "name": "Turn 1 and 2",
+      "x": 22.769,
+      "z": 9.646,
+      "height": 2.881,
+      "from": 94.5
+     },
+     {
+      "name": "Before turn 3",
+      "x": 71.876,
+      "z": 14.914,
+      "height": 3.129,
+      "from": 169.0
+     },
+     {
+      "name": "Before turn 3",
+      "x": 121.463,
+      "z": 25.089,
+      "height": 3.033,
+      "from": 219.0
+     },
+     {
+      "name": "Turn 3",
+      "x": 168.177,
+      "z": 34.247,
+      "height": 2.964,
+      "from": 267.0
+     },
+     {
+      "name": "Turn 4",
+      "x": 200.193,
+      "z": 82.38,
+      "height": 2.676,
+      "from": 355.5
+     },
+     {
+      "name": "Turn 5",
+      "x": 161.98,
+      "z": 131.201,
+      "height": 3.077,
+      "from": 403.5
+     },
+     {
+      "name": "Before turn 6",
+      "x": 179.793,
+      "z": 191.396,
+      "height": 2.734,
+      "from": 462.0
+     },
+     {
+      "name": "Before turn 6",
+      "x": 123.289,
+      "z": 222.195,
+      "height": 3.031,
+      "from": 512.0
+     },
+     {
+      "name": "Turn 6",
+      "x": 108.257,
+      "z": 259.595,
+      "height": 3.139,
+      "from": 556.0
+     },
+     {
+      "name": "Before turn 7",
+      "x": 72.052,
+      "z": 225.069,
+      "height": 2.867,
+      "from": 656.5
+     },
+     {
+      "name": "Turn 7",
+      "x": 111.673,
+      "z": 188.802,
+      "height": 2.962,
+      "from": 694.5
+     },
+     {
+      "name": "Turn 8",
+      "x": 115.948,
+      "z": 137.597,
+      "height": 2.982,
+      "from": 754.5
+     },
+     {
+      "name": "Turn 9",
+      "x": 96.817,
+      "z": 86.669,
+      "height": 5.957,
+      "from": 834.5
+     },
+     {
+      "name": "Turn 10",
+      "x": 128.335,
+      "z": 56.057,
+      "height": 5.879,
+      "from": 926.5
+     },
+     {
+      "name": "Before turn 11",
+      "x": 92.902,
+      "z": 45.579,
+      "height": 6.069,
+      "from": 1015.0
+     },
+     {
+      "name": "Turn 11",
+      "x": 52.807,
+      "z": 47.854,
+      "height": 3.008,
+      "from": 1061.0
+     },
+     {
+      "name": "Before turn 12",
+      "x": 52.374,
+      "z": 79.736,
+      "height": 2.979,
+      "from": 1137.5
+     },
+     {
+      "name": "Before turn 12",
+      "x": 33.643,
+      "z": 128.441,
+      "height": 3.111,
+      "from": 1177.5
+     },
+     {
+      "name": "Last straight",
+      "x": 37.72,
+      "z": 161.618,
+      "height": 2.978,
+      "from": 1221.5
+     },
+     {
+      "name": "Turn 12",
+      "x": 22.629,
+      "z": 190.437,
+      "height": 2.961,
+      "from": 1268.0
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 1376.5,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_1500_amateur": {
@@ -75899,6 +76182,171 @@
       "joins": 1383.834
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -21.713,
+      "z": 103.81,
+      "height": 5.745,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 20.0,
+      "locked": true
+     },
+     {
+      "name": "Before turn 2",
+      "x": 27.39,
+      "z": 25.382,
+      "height": 3.056,
+      "from": 94.0
+     },
+     {
+      "name": "Turn 2",
+      "x": 57.045,
+      "z": 13.922,
+      "height": 3.113,
+      "from": 136.0
+     },
+     {
+      "name": "Before turn 3",
+      "x": 106.192,
+      "z": 20.632,
+      "height": 2.967,
+      "from": 188.0
+     },
+     {
+      "name": "Turn 3",
+      "x": 155.497,
+      "z": 38.576,
+      "height": 2.935,
+      "from": 242.1
+     },
+     {
+      "name": "Before turn 4",
+      "x": 200.219,
+      "z": 81.677,
+      "height": 2.676,
+      "from": 318.1
+     },
+     {
+      "name": "Turn 4",
+      "x": 161.875,
+      "z": 130.271,
+      "height": 3.071,
+      "from": 366.1
+     },
+     {
+      "name": "Before turn 5",
+      "x": 180.095,
+      "z": 190.668,
+      "height": 2.74,
+      "from": 424.0
+     },
+     {
+      "name": "Before turn 5",
+      "x": 123.642,
+      "z": 221.098,
+      "height": 3.026,
+      "from": 474.0
+     },
+     {
+      "name": "Turn 5",
+      "x": 108.361,
+      "z": 258.373,
+      "height": 3.139,
+      "from": 522.1
+     },
+     {
+      "name": "Before turn 6",
+      "x": 72.049,
+      "z": 225.286,
+      "height": 2.869,
+      "from": 620.1
+     },
+     {
+      "name": "Turn 6",
+      "x": 111.736,
+      "z": 189.097,
+      "height": 2.963,
+      "from": 658.1
+     },
+     {
+      "name": "Turn 7",
+      "x": 115.814,
+      "z": 138.352,
+      "height": 2.98,
+      "from": 714.1
+     },
+     {
+      "name": "Turn 8",
+      "x": 95.927,
+      "z": 85.856,
+      "height": 5.934,
+      "from": 795.6
+     },
+     {
+      "name": "Turn 9",
+      "x": 127.798,
+      "z": 56.7,
+      "height": 5.904,
+      "from": 885.6
+     },
+     {
+      "name": "Before turn 10",
+      "x": 87.814,
+      "z": 49.28,
+      "height": 2.938,
+      "from": 979.7
+     },
+     {
+      "name": "Turn 10",
+      "x": 52.775,
+      "z": 47.945,
+      "height": 3.008,
+      "from": 1022.2
+     },
+     {
+      "name": "Before turn 11",
+      "x": 52.635,
+      "z": 78.741,
+      "height": 2.981,
+      "from": 1095.6
+     },
+     {
+      "name": "Turn 11",
+      "x": 34.061,
+      "z": 129.415,
+      "height": 3.108,
+      "from": 1137.6
+     },
+     {
+      "name": "Before turn 12",
+      "x": 37.234,
+      "z": 163.961,
+      "height": 2.982,
+      "from": 1181.6
+     },
+     {
+      "name": "Turn 12",
+      "x": 22.288,
+      "z": 190.523,
+      "height": 2.96,
+      "from": 1227.7
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 1333.7,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_1500_hotlap": {
@@ -77548,6 +77996,171 @@
       "joins": 277.678
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -17.725,
+      "z": 103.564,
+      "height": 6.116,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 18.0,
+      "locked": true
+     },
+     {
+      "name": "Turn 1 and 2",
+      "x": 23.798,
+      "z": 9.542,
+      "height": 2.892,
+      "from": 92.5
+     },
+     {
+      "name": "Before turn 3",
+      "x": 70.243,
+      "z": 14.83,
+      "height": 3.104,
+      "from": 167.0
+     },
+     {
+      "name": "Before turn 3",
+      "x": 119.942,
+      "z": 24.572,
+      "height": 2.991,
+      "from": 215.0
+     },
+     {
+      "name": "Turn 3",
+      "x": 169.482,
+      "z": 34.63,
+      "height": 3.018,
+      "from": 267.0
+     },
+     {
+      "name": "Turn 4",
+      "x": 200.209,
+      "z": 83.571,
+      "height": 2.678,
+      "from": 355.5
+     },
+     {
+      "name": "Turn 5",
+      "x": 162.016,
+      "z": 132.153,
+      "height": 3.083,
+      "from": 401.4
+     },
+     {
+      "name": "Before turn 6",
+      "x": 179.312,
+      "z": 192.66,
+      "height": 2.721,
+      "from": 461.4
+     },
+     {
+      "name": "Before turn 6",
+      "x": 122.838,
+      "z": 223.563,
+      "height": 3.037,
+      "from": 512.0
+     },
+     {
+      "name": "Turn 6",
+      "x": 106.672,
+      "z": 264.861,
+      "height": 6.133,
+      "from": 557.9
+     },
+     {
+      "name": "Before turn 7",
+      "x": 72.602,
+      "z": 233.391,
+      "height": 2.949,
+      "from": 647.9
+     },
+     {
+      "name": "Turn 7",
+      "x": 111.735,
+      "z": 188.213,
+      "height": 2.959,
+      "from": 690.4
+     },
+     {
+      "name": "Turn 8",
+      "x": 115.818,
+      "z": 137.507,
+      "height": 2.983,
+      "from": 752.4
+     },
+     {
+      "name": "Turn 9",
+      "x": 96.286,
+      "z": 79.596,
+      "height": 5.871,
+      "from": 836.4
+     },
+     {
+      "name": "Turn 10",
+      "x": 127.94,
+      "z": 57.089,
+      "height": 5.925,
+      "from": 918.9
+     },
+     {
+      "name": "Before turn 11",
+      "x": 89.121,
+      "z": 49.53,
+      "height": 3.004,
+      "from": 1016.9
+     },
+     {
+      "name": "Turn 11",
+      "x": 52.237,
+      "z": 48.001,
+      "height": 3.007,
+      "from": 1060.9
+     },
+     {
+      "name": "Before turn 12",
+      "x": 52.502,
+      "z": 75.243,
+      "height": 2.988,
+      "from": 1133.4
+     },
+     {
+      "name": "Before turn 12",
+      "x": 34.067,
+      "z": 129.306,
+      "height": 3.108,
+      "from": 1175.3
+     },
+     {
+      "name": "Last straight",
+      "x": 37.522,
+      "z": 162.71,
+      "height": 2.98,
+      "from": 1221.4
+     },
+     {
+      "name": "Turn 12",
+      "x": 22.076,
+      "z": 190.767,
+      "height": 2.958,
+      "from": 1267.9
+     },
+     {
+      "name": "Start grid",
+      "x": -7.375,
+      "z": 104.05,
+      "height": 5.08,
+      "from": 1348.8,
+      "locked": true
+     }
+    ],
     "start_line": "line"
    },
    "vp_1500_short": {
@@ -78851,6 +79464,144 @@
       "joins": 1139.989
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -21.694,
+      "z": 103.972,
+      "height": 5.741,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 18.5,
+      "locked": true
+     },
+     {
+      "name": "Turn 1",
+      "x": 22.486,
+      "z": 9.732,
+      "height": 2.878,
+      "from": 87.0
+     },
+     {
+      "name": "Before turn 2",
+      "x": 66.629,
+      "z": 14.76,
+      "height": 3.09,
+      "from": 152.0
+     },
+     {
+      "name": "Before turn 2",
+      "x": 116.231,
+      "z": 23.411,
+      "height": 2.986,
+      "from": 198.4
+     },
+     {
+      "name": "Turn 2 and 3",
+      "x": 167.825,
+      "z": 34.165,
+      "height": 2.923,
+      "from": 246.5
+     },
+     {
+      "name": "Before turn 4",
+      "x": 200.789,
+      "z": 91.941,
+      "height": 2.672,
+      "from": 333.9
+     },
+     {
+      "name": "Turn 4 and 5",
+      "x": 159.363,
+      "z": 140.708,
+      "height": 3.122,
+      "from": 381.9
+     },
+     {
+      "name": "Turn 6",
+      "x": 114.262,
+      "z": 136.677,
+      "height": 2.985,
+      "from": 478.4
+     },
+     {
+      "name": "Turn 7",
+      "x": 96.383,
+      "z": 83.046,
+      "height": 5.924,
+      "from": 513.9
+     },
+     {
+      "name": "Turn 8",
+      "x": 127.792,
+      "z": 55.19,
+      "height": 5.85,
+      "from": 595.4
+     },
+     {
+      "name": "Before turn 9",
+      "x": 94.959,
+      "z": 50.833,
+      "height": 3.21,
+      "from": 677.0
+     },
+     {
+      "name": "Turn 9",
+      "x": 55.681,
+      "z": 47.365,
+      "height": 3.022,
+      "from": 717.9
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 790.4,
+      "locked": true
+     },
+     {
+      "name": "Before turn 10",
+      "x": 31.852,
+      "z": 125.285,
+      "height": 3.123,
+      "from": 821.9
+     },
+     {
+      "name": "Before turn 10",
+      "x": 38.182,
+      "z": 158.022,
+      "height": 2.973,
+      "from": 862.3
+     },
+     {
+      "name": "Turn 10",
+      "x": 23.79,
+      "z": 193.383,
+      "height": 2.95,
+      "from": 908.9
+     },
+     {
+      "name": "Last straight",
+      "x": 17.842,
+      "z": 166.049,
+      "height": 2.913,
+      "from": 988.4
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 1017.9,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_1500_short_amateur": {
@@ -80140,6 +80891,143 @@
       "joins": 1105.304
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -21.688,
+      "z": 104.026,
+      "height": 5.741,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 18.5,
+      "locked": true
+     },
+     {
+      "name": "Before turn 1",
+      "x": 30.863,
+      "z": 14.605,
+      "height": 6.172,
+      "from": 89.5
+     },
+     {
+      "name": "Before turn 1",
+      "x": 67.697,
+      "z": 14.779,
+      "height": 3.084,
+      "from": 133.9
+     },
+     {
+      "name": "Before turn 1",
+      "x": 117.636,
+      "z": 23.848,
+      "height": 2.989,
+      "from": 183.5
+     },
+     {
+      "name": "Turn 1",
+      "x": 159.039,
+      "z": 40.259,
+      "height": 2.93,
+      "from": 229.5
+     },
+     {
+      "name": "Before turn 2",
+      "x": 200.706,
+      "z": 91.15,
+      "height": 2.673,
+      "from": 298.9
+     },
+     {
+      "name": "Turn 2 and 3",
+      "x": 159.337,
+      "z": 140.642,
+      "height": 3.122,
+      "from": 346.5
+     },
+     {
+      "name": "Turn 4",
+      "x": 108.199,
+      "z": 133.863,
+      "height": 2.929,
+      "from": 442.5
+     },
+     {
+      "name": "Turn 5",
+      "x": 96.293,
+      "z": 81.411,
+      "height": 5.83,
+      "from": 481.0
+     },
+     {
+      "name": "Turn 6",
+      "x": 127.494,
+      "z": 55.018,
+      "height": 5.84,
+      "from": 555.9
+     },
+     {
+      "name": "Before turn 7",
+      "x": 96.249,
+      "z": 51.14,
+      "height": 3.278,
+      "from": 636.4
+     },
+     {
+      "name": "Turn 7",
+      "x": 56.64,
+      "z": 47.232,
+      "height": 3.027,
+      "from": 676.9
+     },
+     {
+      "name": "Before turn 8",
+      "x": 52.188,
+      "z": 73.176,
+      "height": 2.992,
+      "from": 744.9
+     },
+     {
+      "name": "Before turn 8",
+      "x": 34.735,
+      "z": 130.917,
+      "height": 3.103,
+      "from": 786.9
+     },
+     {
+      "name": "Before turn 8",
+      "x": 37.162,
+      "z": 164.297,
+      "height": 2.982,
+      "from": 829.4
+     },
+     {
+      "name": "Turn 8",
+      "x": 20.027,
+      "z": 192.265,
+      "height": 2.95,
+      "from": 872.9
+     },
+     {
+      "name": "Last straight",
+      "x": 17.787,
+      "z": 165.559,
+      "height": 2.922,
+      "from": 945.9
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 975.3,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_1500_short_2": {
@@ -81541,6 +82429,144 @@
       "joins": 1139.989
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -21.694,
+      "z": 103.972,
+      "height": 5.741,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 20.0,
+      "locked": true
+     },
+     {
+      "name": "Turn 1",
+      "x": 22.486,
+      "z": 9.732,
+      "height": 2.878,
+      "from": 94.0
+     },
+     {
+      "name": "Before turn 2",
+      "x": 66.629,
+      "z": 14.76,
+      "height": 3.09,
+      "from": 164.5
+     },
+     {
+      "name": "Before turn 2",
+      "x": 116.231,
+      "z": 23.411,
+      "height": 2.986,
+      "from": 214.5
+     },
+     {
+      "name": "Turn 2 and 3",
+      "x": 167.825,
+      "z": 34.165,
+      "height": 2.923,
+      "from": 267.0
+     },
+     {
+      "name": "Before turn 4",
+      "x": 200.789,
+      "z": 91.941,
+      "height": 2.672,
+      "from": 361.0
+     },
+     {
+      "name": "Turn 4 and 5",
+      "x": 159.363,
+      "z": 140.708,
+      "height": 3.122,
+      "from": 413.4
+     },
+     {
+      "name": "Turn 6",
+      "x": 114.262,
+      "z": 136.677,
+      "height": 2.985,
+      "from": 513.5
+     },
+     {
+      "name": "Turn 7",
+      "x": 96.383,
+      "z": 83.046,
+      "height": 5.924,
+      "from": 552.0
+     },
+     {
+      "name": "Turn 8",
+      "x": 127.792,
+      "z": 55.19,
+      "height": 5.85,
+      "from": 639.9
+     },
+     {
+      "name": "Before turn 9",
+      "x": 94.959,
+      "z": 50.833,
+      "height": 3.21,
+      "from": 728.4
+     },
+     {
+      "name": "Turn 9",
+      "x": 55.681,
+      "z": 47.365,
+      "height": 3.022,
+      "from": 772.4
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 851.0,
+      "locked": true
+     },
+     {
+      "name": "Before turn 10",
+      "x": 31.852,
+      "z": 125.285,
+      "height": 3.123,
+      "from": 884.9
+     },
+     {
+      "name": "Before turn 10",
+      "x": 38.182,
+      "z": 158.022,
+      "height": 2.973,
+      "from": 928.9
+     },
+     {
+      "name": "Turn 10",
+      "x": 23.79,
+      "z": 193.383,
+      "height": 2.95,
+      "from": 978.9
+     },
+     {
+      "name": "Last straight",
+      "x": 17.842,
+      "z": 166.049,
+      "height": 2.913,
+      "from": 1065.4
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 1097.4,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_1500_short_2_amateur": {
@@ -82900,6 +83926,143 @@
       "joins": 1105.304
      }
     },
+    "cameras": [
+     {
+      "name": "Start grid",
+      "x": -21.688,
+      "z": 104.026,
+      "height": 5.741,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 20.0,
+      "locked": true
+     },
+     {
+      "name": "Before turn 1",
+      "x": 30.863,
+      "z": 14.605,
+      "height": 6.172,
+      "from": 97.5
+     },
+     {
+      "name": "Before turn 1",
+      "x": 67.697,
+      "z": 14.779,
+      "height": 3.084,
+      "from": 145.5
+     },
+     {
+      "name": "Before turn 1",
+      "x": 117.636,
+      "z": 23.848,
+      "height": 2.989,
+      "from": 199.5
+     },
+     {
+      "name": "Turn 1",
+      "x": 159.039,
+      "z": 40.259,
+      "height": 2.93,
+      "from": 249.0
+     },
+     {
+      "name": "Before turn 2",
+      "x": 200.706,
+      "z": 91.15,
+      "height": 2.673,
+      "from": 324.5
+     },
+     {
+      "name": "Turn 2 and 3",
+      "x": 159.337,
+      "z": 140.642,
+      "height": 3.122,
+      "from": 376.5
+     },
+     {
+      "name": "Turn 4",
+      "x": 108.199,
+      "z": 133.863,
+      "height": 2.929,
+      "from": 476.0
+     },
+     {
+      "name": "Turn 5",
+      "x": 96.293,
+      "z": 81.411,
+      "height": 5.83,
+      "from": 518.0
+     },
+     {
+      "name": "Turn 6",
+      "x": 127.494,
+      "z": 55.018,
+      "height": 5.84,
+      "from": 599.5
+     },
+     {
+      "name": "Before turn 7",
+      "x": 96.249,
+      "z": 51.14,
+      "height": 3.278,
+      "from": 687.0
+     },
+     {
+      "name": "Turn 7",
+      "x": 56.64,
+      "z": 47.232,
+      "height": 3.027,
+      "from": 731.0
+     },
+     {
+      "name": "Before turn 8",
+      "x": 52.188,
+      "z": 73.176,
+      "height": 2.992,
+      "from": 805.1
+     },
+     {
+      "name": "Before turn 8",
+      "x": 34.735,
+      "z": 130.917,
+      "height": 3.103,
+      "from": 850.5
+     },
+     {
+      "name": "Before turn 8",
+      "x": 37.162,
+      "z": 164.297,
+      "height": 2.982,
+      "from": 896.5
+     },
+     {
+      "name": "Turn 8",
+      "x": 20.027,
+      "z": 192.265,
+      "height": 2.95,
+      "from": 944.1
+     },
+     {
+      "name": "Last straight",
+      "x": 17.787,
+      "z": 165.559,
+      "height": 2.922,
+      "from": 1023.6
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 1055.5,
+      "locked": true
+     }
+    ],
     "start_line": "checker"
    },
    "vp_2500": {
@@ -85319,6 +86482,285 @@
       "joins": 278.078
      }
     },
+    "cameras": [
+     {
+      "name": "Before turn 1",
+      "x": 6.097,
+      "z": 68.569,
+      "height": 5.816,
+      "from": 0.0
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 40.0,
+      "locked": true
+     },
+     {
+      "name": "Turn 1 and 2",
+      "x": 23.512,
+      "z": 9.636,
+      "height": 2.888,
+      "from": 92.5
+     },
+     {
+      "name": "Before turn 3",
+      "x": 71.173,
+      "z": 14.874,
+      "height": 3.119,
+      "from": 166.5
+     },
+     {
+      "name": "Before turn 3",
+      "x": 120.793,
+      "z": 24.84,
+      "height": 3.016,
+      "from": 216.5
+     },
+     {
+      "name": "Turn 3",
+      "x": 169.034,
+      "z": 34.297,
+      "height": 3.004,
+      "from": 266.4
+     },
+     {
+      "name": "Turn 4",
+      "x": 200.231,
+      "z": 83.285,
+      "height": 2.677,
+      "from": 354.5
+     },
+     {
+      "name": "Turn 5",
+      "x": 161.887,
+      "z": 131.922,
+      "height": 3.081,
+      "from": 400.5
+     },
+     {
+      "name": "Before turn 6",
+      "x": 179.356,
+      "z": 192.399,
+      "height": 2.724,
+      "from": 460.5
+     },
+     {
+      "name": "Before turn 6",
+      "x": 122.821,
+      "z": 223.222,
+      "height": 3.036,
+      "from": 510.5
+     },
+     {
+      "name": "Turn 6",
+      "x": 108.311,
+      "z": 258.666,
+      "height": 3.138,
+      "from": 554.9
+     },
+     {
+      "name": "Before turn 7",
+      "x": 77.942,
+      "z": 226.11,
+      "height": 5.908,
+      "from": 652.9
+     },
+     {
+      "name": "Turn 7",
+      "x": 111.799,
+      "z": 188.461,
+      "height": 2.96,
+      "from": 690.4
+     },
+     {
+      "name": "Turn 8",
+      "x": 115.984,
+      "z": 137.556,
+      "height": 2.982,
+      "from": 750.9
+     },
+     {
+      "name": "Turn 9",
+      "x": 96.112,
+      "z": 86.376,
+      "height": 5.972,
+      "from": 832.9
+     },
+     {
+      "name": "Turn 10",
+      "x": 128.109,
+      "z": 56.509,
+      "height": 5.898,
+      "from": 922.4
+     },
+     {
+      "name": "Before turn 11",
+      "x": 89.892,
+      "z": 49.699,
+      "height": 3.018,
+      "from": 1014.9
+     },
+     {
+      "name": "Before turn 11",
+      "x": 52.575,
+      "z": 47.881,
+      "height": 3.007,
+      "from": 1058.9
+     },
+     {
+      "name": "Race control",
+      "x": -44.8,
+      "z": 82.7,
+      "height": 4.714,
+      "from": 1120.9,
+      "locked": true
+     },
+     {
+      "name": "Before turn 12",
+      "x": 33.845,
+      "z": 128.575,
+      "height": 3.109,
+      "from": 1168.9
+     },
+     {
+      "name": "Before turn 12",
+      "x": 43.499,
+      "z": 176.7,
+      "height": 6.008,
+      "from": 1224.9
+     },
+     {
+      "name": "Before turn 12",
+      "x": 71.925,
+      "z": 224.222,
+      "height": 5.858,
+      "from": 1272.9
+     },
+     {
+      "name": "Turn 12",
+      "x": 29.992,
+      "z": 267.02,
+      "height": 3.106,
+      "from": 1322.9
+     },
+     {
+      "name": "Before turn 13",
+      "x": -0.884,
+      "z": 273.754,
+      "height": 3.214,
+      "from": 1391.4
+     },
+     {
+      "name": "Before turn 13",
+      "x": -46.75,
+      "z": 276.219,
+      "height": 6.608,
+      "from": 1433.4
+     },
+     {
+      "name": "Before turn 13",
+      "x": -96.128,
+      "z": 307.113,
+      "height": 4.097,
+      "from": 1481.4
+     },
+     {
+      "name": "Turn 13",
+      "x": -138.819,
+      "z": 271.273,
+      "height": 6.047,
+      "from": 1527.4
+     },
+     {
+      "name": "Turn 14",
+      "x": -126.46,
+      "z": 222.931,
+      "height": 5.963,
+      "from": 1619.3
+     },
+     {
+      "name": "Judges' tower",
+      "x": -168.3,
+      "z": 160.5,
+      "height": 6.192,
+      "from": 1675.4,
+      "locked": true
+     },
+     {
+      "name": "Turn 15 and 16",
+      "x": -137.25,
+      "z": 111.742,
+      "height": 2.771,
+      "from": 1727.4
+     },
+     {
+      "name": "Turn 17",
+      "x": -105.593,
+      "z": 64.341,
+      "height": 3.234,
+      "from": 1823.4
+     },
+     {
+      "name": "Before turn 18",
+      "x": -95.537,
+      "z": 96.257,
+      "height": 5.609,
+      "from": 1929.8
+     },
+     {
+      "name": "Before turn 18",
+      "x": -100.64,
+      "z": 129.218,
+      "height": 2.733,
+      "from": 1955.8
+     },
+     {
+      "name": "Turn 18",
+      "x": -60.503,
+      "z": 167.415,
+      "height": 3.143,
+      "from": 2005.8
+     },
+     {
+      "name": "Turn 19",
+      "x": -54.38,
+      "z": 219.261,
+      "height": 5.669,
+      "from": 2065.8
+     },
+     {
+      "name": "Before turn 20",
+      "x": -48.585,
+      "z": 246.327,
+      "height": 5.997,
+      "from": 2111.8
+     },
+     {
+      "name": "Turn 20",
+      "x": -22.508,
+      "z": 235.183,
+      "height": 2.928,
+      "from": 2189.8
+     },
+     {
+      "name": "Last straight",
+      "x": -14.395,
+      "z": 210.97,
+      "height": 3.57,
+      "from": 2247.3
+     },
+     {
+      "name": "Start grid",
+      "x": -11.26,
+      "z": 104.05,
+      "height": 5.063,
+      "from": 2287.3,
+      "locked": true
+     }
+    ],
     "start_line": "line"
    },
    "vp_kids": {
@@ -85746,6 +87188,29 @@
       "joins": 4.135
      }
     },
+    "cameras": [
+     {
+      "name": "Turn 1",
+      "x": -62.386,
+      "z": -57.821,
+      "height": 6.205,
+      "from": 0.0
+     },
+     {
+      "name": "Turn 2",
+      "x": -98.816,
+      "z": -58.914,
+      "height": 6.465,
+      "from": 103.9
+     },
+     {
+      "name": "Start grid",
+      "x": -97.343,
+      "z": -28.33,
+      "height": 4.431,
+      "from": 187.8
+     }
+    ],
     "start_line": "checker"
    }
   },
@@ -94429,9 +95894,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94462,9 +95927,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94495,9 +95960,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94528,9 +95993,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94561,9 +96026,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94594,9 +96059,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94627,9 +96092,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94660,9 +96125,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94693,9 +96158,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94726,9 +96191,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94759,9 +96224,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -94792,9 +96257,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -94824,9 +96289,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -94856,9 +96321,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -94997,9 +96462,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -95029,9 +96494,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -95061,9 +96526,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -95956,9 +97421,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_2500",
      "vp_kids"
     ]
@@ -95989,9 +97454,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_2500",
      "vp_kids"
     ]
@@ -96022,9 +97487,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_2500",
      "vp_kids"
     ]
@@ -96055,9 +97520,9 @@
      "vp_1500_amateur",
      "vp_1500_hotlap",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_2500",
      "vp_kids"
     ]
@@ -96088,9 +97553,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -96120,9 +97585,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -96217,9 +97682,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -96249,9 +97714,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -96281,9 +97746,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
      "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur",
      "vp_kids"
     ]
    },
@@ -96310,8 +97775,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96337,8 +97802,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96364,8 +97829,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96391,8 +97856,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96418,8 +97883,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96445,8 +97910,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96472,8 +97937,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96499,8 +97964,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96526,8 +97991,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96553,8 +98018,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96580,8 +98045,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96607,8 +98072,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96634,8 +98099,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -96661,8 +98126,8 @@
     "collision": "dynamic",
     "layouts": [
      "vp_1500_amateur",
-     "vp_1500_short_amateur",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -97781,9 +99246,9 @@
      "vp_1500",
      "vp_1500_amateur",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -99886,7 +101351,7 @@
    },
    {
     "name": "BUILDING_PADDOCK_BUILDING_M",
-    "model": "paddock_building_m",
+    "model": "hall_bar",
     "curve": [
      {
       "p": [
@@ -99908,7 +101373,7 @@
    },
    {
     "name": "BUILDING_PADDOCK_BUILDING_N",
-    "model": "paddock_building_n",
+    "model": "hall_arched",
     "curve": [
      {
       "p": [
@@ -99930,7 +101395,7 @@
    },
    {
     "name": "BUILDING_PADDOCK_BUILDING_S",
-    "model": "paddock_building_s",
+    "model": "hall_arched_small",
     "curve": [
      {
       "p": [
@@ -99974,7 +101439,7 @@
    },
    {
     "name": "BUILDING_JUDGES_TOWER_WEST",
-    "model": "judges_tower_west",
+    "model": "judges_tower",
     "curve": [
      {
       "p": [
@@ -100150,7 +101615,7 @@
    },
    {
     "name": "BUILDING_HOTLAP_BUILDING",
-    "model": "hotlap_building",
+    "model": "garage_row",
     "curve": [
      {
       "p": [
@@ -100172,7 +101637,7 @@
    },
    {
     "name": "BUILDING_EAST_BUILDING_M",
-    "model": "east_building_m",
+    "model": "hall_l",
     "curve": [
      {
       "p": [
@@ -100194,7 +101659,7 @@
    },
    {
     "name": "BUILDING_EAST_BUILDING_S",
-    "model": "east_building_s",
+    "model": "hall_long",
     "curve": [
      {
       "p": [
@@ -100216,7 +101681,7 @@
    },
    {
     "name": "BUILDING_EAST_BUILDING_B",
-    "model": "east_building_b",
+    "model": "hall_small",
     "curve": [
      {
       "p": [
@@ -100481,9 +101946,9 @@
     "layouts": [
      "vp_1500",
      "vp_1500_short",
-     "vp_1500_short_amateur",
      "vp_1500_short_2",
-     "vp_1500_short_2_amateur"
+     "vp_1500_short_2_amateur",
+     "vp_1500_short_amateur"
     ]
    },
    {
@@ -102990,7 +104455,7 @@
    },
    {
     "name": "BUILDING_EAST_SHED_N",
-    "model": "east_shed_n",
+    "model": "shed_white_30",
     "curve": [
      {
       "p": [
@@ -103012,7 +104477,7 @@
    },
    {
     "name": "BUILDING_EAST_SHED_M",
-    "model": "east_shed_m",
+    "model": "shed_white_24",
     "curve": [
      {
       "p": [
@@ -103034,7 +104499,7 @@
    },
    {
     "name": "BUILDING_EAST_SHED_S",
-    "model": "east_shed_s",
+    "model": "shed_white_14",
     "curve": [
      {
       "p": [
@@ -103188,7 +104653,7 @@
    },
    {
     "name": "BUILDING_HOUSE_1",
-    "model": "house_1",
+    "model": "house_hip",
     "curve": [
      {
       "p": [
@@ -103210,7 +104675,7 @@
    },
    {
     "name": "BUILDING_HOUSE_2",
-    "model": "house_2",
+    "model": "house_gable",
     "curve": [
      {
       "p": [
@@ -103232,7 +104697,7 @@
    },
    {
     "name": "BUILDING_VELOGRILL",
-    "model": "velogrill",
+    "model": "restaurant",
     "curve": [
      {
       "p": [
@@ -103449,7 +104914,7 @@
    },
    {
     "name": "BUILDING_SOUTH_WAREHOUSE",
-    "model": "south_warehouse",
+    "model": "warehouse",
     "curve": [
      {
       "p": [

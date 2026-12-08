@@ -24,6 +24,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 import kn5io
+from compass import NorthUp
 from corners import corners
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -395,10 +396,12 @@ def draw(lay, sc, cams, rs, line, dist, total):
     lo = np.minimum(xz.min(0), camxz.min(0)) - 15
     hi = np.maximum(xz.max(0), camxz.max(0)) + 15
     S = 1100 / (hi - lo).max()
-    W, H = ((hi - lo) * S).astype(int) + 40
+    # north up, as the track lies on the ground (tools/compass.py), 20 pixels in from each edge
+    frame = NorthUp.over(np.r_[xz, camxz], 15, S, offset=(20, 20), extra=(40, 40))
+    W, H = frame.size
     im = Image.new('RGB', (int(W), int(H)), (248, 247, 242))
     d = ImageDraw.Draw(im)
-    P = lambda q: (float(W - 20 - (q[0] - lo[0]) * S), float(H - 20 - (q[1] - lo[1]) * S))   # x runs left, z up
+    P = lambda q: frame.px(q[0], q[1])
     f = ImageFont.truetype('arial.ttf', 13)
     pal = [(214, 69, 65), (49, 112, 204), (46, 150, 80), (230, 140, 30), (140, 70, 180), (20, 150, 160), (190, 60, 140)]
     for j, (c, a, b, _) in enumerate(rs):

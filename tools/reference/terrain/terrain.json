@@ -87,5 +87,51 @@
    "type": "raster",
    "file": "short_2_jump.npz"
   }
- ]
+ ],
+ "far": {
+  "heights": [
+   "tools/reference/elevation/google_2*.json",
+   "tools/reference/elevation/google_wide_*.json",
+   "tools/reference/surroundings/google_heights_*.json",
+   "tools/reference/surroundings/far_heights_*.json"
+  ],
+  "pictures": [
+   {
+    "file": "tools/reference/surroundings/far_middle.jpg",
+    "area_x_z": [
+     [
+      -4096,
+      4096
+     ],
+     [
+      -4096,
+      4096
+     ]
+    ]
+   },
+   {
+    "file": "tools/reference/surroundings/far_outer.jpg",
+    "area_x_z": [
+     [
+      -16384,
+      16384
+     ],
+     [
+      -16384,
+      16384
+     ]
+    ]
+   }
+  ],
+  "area_x_z": [
+   [
+    -16384,
+    16384
+   ],
+   [
+    -16384,
+    16384
+   ]
+  ]
+ }
 }

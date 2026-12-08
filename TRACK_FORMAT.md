@@ -14,7 +14,10 @@ Every JSON file here has a `version`, so a reader can convert an older one.
 ## Coordinates
 
 Metres; y up; x west and z north, as the track has always used. Headings are radians from +z
-toward +x. A game whose coordinates differ converts them in its build.
+toward +x. A game whose coordinates differ converts them in its build. Whatever has a north of its
+own (a picture from above, a map, a terrain, BeamNG's level) is drawn north up, east on the right:
+the editor turns the track's axes for it in one place (its `src/engine/compass.ts`), the tools that
+draw the track in `tools/compass.py`, so none of them mirrors anything by itself.
 
 ## Source and what is made from it
 
@@ -115,6 +118,10 @@ mapping is nearly flat.
 
 ## Materials
 
+The editor's own library (its `models/library`: `materials.json`, `textures/`, `lights.json` and `surfaces.json`)
+lies under the track's `source` files of the same names: an entry or picture the track lacks is the editor's, and the
+track's of the same name wins. A track keeps only its own.
+
 `source/materials.json`, version and one entry each, by name:
 
 ```json
@@ -166,13 +173,13 @@ of what's see-through as a map of its own; rFactor 2's later.
   "asphalt": { "targets": { "ac": "ROAD", "beamng": "ASPHALT" } },
   "rumble":  { "targets": { "ac": "KERB", "beamng": "RUMBLE_STRIP" } },
   "kerb":    { "targets": { "ac": "KERB", "beamng": "RUMBLE_STRIP" } },
-  "grass":   { "targets": { "ac": "GRASS", "beamng": "VELOPARK_GRASS" } } } }
+  "grass":   { "targets": { "ac": "GRASS", "beamng": "TRACK_GRASS" } } } }
 ```
 
 A rumble is a kerb laid on the road's edge; `kerb` is the concrete kerb pieces and the pavers. AC drives both as
 KERB, which gives them its kerb sound, force feedback and vibration (as ROAD, the rumbles were silent). How each grips is each game's own: AC's by its surface's key
 (`targets.ac`), BeamNG's by its ground model (`targets.beamng`, ASPHALT where it's left out). A ground model the
-game lacks is the level's own, made by its build: VELOPARK_GRASS is BeamNG's GRASS with a soft layer 1 cm deep,
+game lacks is the level's own, made by its build: TRACK_GRASS is BeamNG's GRASS with a soft layer 1 cm deep,
 not 5, which would hide half a kart's tyre.
 
 ## Racing lines

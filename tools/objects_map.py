@@ -1,7 +1,7 @@
 """Draw what stands round the track from above, each thing by name, to talk about it by name:
 python tools/objects_map.py [out.png]. Reads the Assetto Corsa build in build/ac (the Top Race
-Editor builds it) and the editor's objects and trees (tools/reference/track.json), x to the left
-and z up, as it lies on the ground, as tools/track_map.py draws the roads.
+Editor builds it) and the editor's objects and trees (tools/reference/track.json), north up,
+as it lies on the ground (tools/compass.py), as tools/track_map.py draws the roads.
 
 The grass, the trees, the dirt roads, the pond and the roads are background colours (the trees
 too many to draw each); the buildings, tyre walls, fences, gates, light poles, gantries, cones,
@@ -16,6 +16,7 @@ from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import unary_union
 
 import kn5io
+from compass import NorthUp
 from track_map import TRACK, font, triangles as flat_triangles
 
 
@@ -41,8 +42,9 @@ SMALL = {'marshal_post', 'open_passage', 'timing_table', 'flagpoles', 'banner_fe
 UNNAMED = {'cone', 'board', 'chair', 'kart', 'globe_lamp'}
 
 
-def to_px(x, z):
-    return (X1 - x) * SCALE, (Z1 - z) * SCALE
+# north up, as the track lies on the ground (tools/compass.py)
+FRAME = NorthUp.area(X0, X1, Z0, Z1, SCALE)
+to_px = FRAME.px
 
 
 def footprint(tri):
@@ -86,7 +88,7 @@ def middle_of(P):
 
 def main(out):
     load = lambda f: kn5io.Model(os.path.join(TRACK, f))
-    img = Image.new('RGB', (int((X1 - X0) * SCALE), int((Z1 - Z0) * SCALE)), COLOURS['grass'])
+    img = Image.new('RGB', FRAME.size, COLOURS['grass'])
     d = ImageDraw.Draw(img)
     track = json.load(open(TRACK_JSON, encoding='utf-8'))
     objects = track['objects']['objects']
@@ -176,7 +178,7 @@ def main(out):
     # the title and the legend
     d.rectangle((0, 0, img.width, 64), fill=(255, 255, 255))
     d.text((12, 8), 'Techspeed Velopark: what stands round the track', fill=(0, 0, 0), font=font(22, True))
-    d.text((12, 38), 'Drawn from the Assetto Corsa build by tools/objects_map.py, each thing by its name in the editor; x runs left, z up. '
+    d.text((12, 38), 'Drawn from the Assetto Corsa build by tools/objects_map.py, each thing by its name in the editor; north up. '
                      'Trees and grass as background colours.', fill=(60, 60, 60), font=font(12))
     keys = [('grass', 'grass'), ('trees', 'trees'), ('dirt', 'dirt road'), ('water', 'pond'), ('road', 'road'),
             ('paving', 'paving'), ('building', 'building'), ('tyres', 'tyre wall'), ('fence', 'fence'),
