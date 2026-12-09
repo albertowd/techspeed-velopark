@@ -18,12 +18,6 @@ venv/
 # Poly Haven's scans (CC0) the editor's scripts/trees.ts paints the trees' textures from; fetched again when missing
 tools/reference/materials/
 
-# what the tools taken out in 0.9.0 (in the history before it) kept on disk: their renders and the raw satellite
-# pictures they laid; nothing reads them any more, and they can be deleted
-tools/render/
-tools/reference/surroundings/tiles/
-tools/reference/ground_photo/tiles/
-
 # SonarQube's work folder, and Ruff's cache
 .scannerwork/
 .ruff_cache/

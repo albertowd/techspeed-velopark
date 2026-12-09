@@ -3,7 +3,7 @@
 [tool.ruff]
 line-length = 120                  # the code's own width; the hard limit is max-line-length below
 target-version = "py313"
-extend-exclude = ["tools/reference", "tools/render", "source", "track", "build", "overtake", "docs"]
+extend-exclude = ["tools/reference", "source", "track", "build", "overtake", "docs"]
 
 [tool.ruff.lint]
 # pyflakes, pycodestyle and bugbear: what catches real mistakes (unused or shadowed names, repeated dict keys,

@@ -25,7 +25,7 @@ The track as the Top Race Editor renders it from the build, the same in every ga
 
 ### Screenshots
 
-In the games, from 0.7.0:
+In the games, from 0.9.0 (frames of the video above):
 
 | Assetto Corsa | BeamNG.drive |
 |---|---|

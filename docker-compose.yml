@@ -72,14 +72,12 @@ services:
       SONAR_HOST_URL: http://sonarqube:9000
       SONAR_TOKEN: ${SONAR_TOKEN:-}      # a token from SonarQube (My Account, Security), in .env or the shell
     # only what the analysis reads: the code in tools/ and the workflows. tools/reference (gigabytes of pictures,
-    # heights and the track file) and tools/render are covered by empty folders, or the scanner's searches would walk it all.
+    # heights and the track file) is covered by an empty folder, or the scanner's searches would walk it all.
     # No .git: Git wants to write to it to blame (sonar.scm.disabled)
     volumes:
       - ./tools:/usr/src/tools:ro
       - type: tmpfs
         target: /usr/src/tools/reference
-      - type: tmpfs
-        target: /usr/src/tools/render     # (the old tools' local renders, if still on disk: not code)
       - ./.github:/usr/src/.github:ro
       - ./sonar-project.properties:/usr/src/sonar-project.properties:ro
       - ./build/sonar:/usr/src/build/sonar:ro
