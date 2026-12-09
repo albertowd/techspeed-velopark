@@ -4,6 +4,12 @@
 
 The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, for Assetto Corsa, BeamNG.drive and rFactor 2: ten layouts, from the 227 m kids track to the 2.5 km endurance layout, on the real ground's heights, with the paddock, the race control tower and the trees round it as they are. Download it from [overtake.gg](https://www.overtake.gg/downloads/techspeed-velopark.31817/) or [GitHub's releases](https://github.com/albertowd/techspeed-velopark/releases).
 
+## Video
+
+[![Techspeed Kart 0.3.0 at Velopark 0.9.0, in Assetto Corsa and BeamNG.drive](https://img.youtube.com/vi/BJ1y1BPEJmg/hqdefault.jpg)](https://youtu.be/BJ1y1BPEJmg)
+
+The Techspeed Kart 0.3.0 at Techspeed Velopark 0.9.0, in Assetto Corsa and BeamNG.drive, [on YouTube](https://youtu.be/BJ1y1BPEJmg).
+
 ## Renders
 
 The track as the Top Race Editor renders it from the build, the same in every game.
@@ -48,7 +54,7 @@ Download the latest version from [GitHub's releases](https://github.com/albertow
 
 - `techspeed_velopark_ac.7z` for Assetto Corsa;
 - `techspeed_velopark_beamng.zip` for BeamNG.drive;
-- `techspeed_velopark_rf2.7z` for rFactor 2 (GitHub only).
+- `techspeed_velopark_rf2.7z` for rFactor 2, from [0.8.5's release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5): 0.9.0 has no rFactor 2 version.
 
 They have the same names in every version, so a new download replaces the old one.
 
@@ -70,12 +76,12 @@ Drop the zip in BeamNG's `mods` folder as it is, without unzipping it, and pick 
 
 ### rFactor 2
 
-For now the track runs in rFactor 2's Mod Mode. Unpack the 7z and copy its `techspeed_velopark` folder into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick Techspeed Velopark. Every layout is there, with its AI lines, pit lane and timing. The start lights on the gantries light one by one and go out at the start, the gantry's board shows the track's and the layout's names, and the floodlights come on at night. When updating, delete the old folder first.
+The rFactor 2 version is 0.8.5's for now ([its release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5)): it is left out of 0.9.0, as the track's editor now builds it only where rFactor 2 is installed. It runs in rFactor 2's Mod Mode. Unpack the 7z and copy its `techspeed_velopark` folder into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick Techspeed Velopark. Every layout is there, with its AI lines, pit lane and timing. The start lights on the gantries light one by one and go out at the start, the gantry's board shows the track's and the layout's names, and the floodlights come on at night. When updating, delete the old folder first.
 
 ## Known limits
 
 - The AI lines are generated from the track geometry, not recorded from a driven lap, so AI pace may need tuning.
-- rFactor 2: only in Mod Mode for now; the track is not yet packed for rFactor 2's normal install (MAS and rFCMP files). Its gantry board and screens are still pictures, as rFactor 2 runs no scripts on a track.
+- rFactor 2: still 0.8.5's version, and only in Mod Mode for now; the track is not yet packed for rFactor 2's normal install (MAS and rFCMP files). Its gantry board and screens are still pictures, as rFactor 2 runs no scripts on a track.
 
 ## Track map
 
@@ -97,7 +103,9 @@ Asphalt: ["Aerial Asphalt 01"](https://polyhaven.com/a/aerial_asphalt_01) by Rob
 
 Trees: the bark from ["Bark Blue gum"](https://polyhaven.com/a/bark_bluegum) by Dimitrios Savva, and the leaves from ["Island Tree 01"](https://polyhaven.com/a/island_tree_01) by Rob Tuytel and Rico Cilliers and ["Tree Small 02"](https://polyhaven.com/a/tree_small_02) by Rico Cilliers, all from Poly Haven, licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers. Ground heights: Google's Elevation API and OpenStreetMap.
+Ground: grass, dirt and mud up close from ["Grass004"](https://ambientcg.com/view?id=Grass004) by ambientCG, and ["Red Dirt Mud 01"](https://polyhaven.com/a/red_dirt_mud_01) by Rob Tuytel and ["Muddy Tracks"](https://polyhaven.com/a/muddy_tracks) by Amal Kumar from Poly Haven; the paint's and kerbs' grain from Poly Haven's ["Concrete Floor Painted"](https://polyhaven.com/a/concrete_floor_painted) by Rob Tuytel; all licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics). Ground heights: Google's Elevation API, AWS Terrain Tiles and OpenStreetMap.
 
 ## Contributing
 

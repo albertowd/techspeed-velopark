@@ -26,7 +26,7 @@ The source models (`.glb`, `.kn5`, `.dds`) and the textures in `source/textures`
 
 ## Track map
 
-Every road and kerb of the track by name, to point at one when talking about a change. Roads are the `1ROAD_` meshes of `track.kn5`, as the editor names its roads (`R17` is `1ROAD_17`, the kids track's `RKIDS_0` is `1ROAD_KIDS_0`). Kerbs are the `1ROAD_KERB_` meshes of `track_kerbs.kn5`, by their road and number along it (`17.3` is `1ROAD_KERB_E_17_3`). Blue kerbs are concrete, red ones painted ramps, yellow ones round kerbs, and orange ones floor kerbs. The map shows the track as it lies on the ground, north up (`tools/compass.py`, which every picture of the track from above shares).
+Every road and kerb of the track by name, to point at one when talking about a change. Roads are the `1ROAD_` meshes of `track.kn5`, as the editor names its roads (`R17` is `1ROAD_17`, the kids track's `RKIDS_0` is `1ROAD_KIDS_0`). Kerbs are the `1KERB_KERB_` meshes of `track_kerbs.kn5`, by their road and number along it (`17.3` is `1KERB_KERB_E_17_3`). Blue kerbs are concrete, red ones painted ramps, yellow ones round kerbs, and orange ones floor kerbs. The map shows the track as it lies on the ground, north up (`tools/compass.py`, which every picture of the track from above shares).
 
 [![Track map](docs/track_map.png)](docs/track_map.png)
 

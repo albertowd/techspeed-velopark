@@ -45,8 +45,11 @@ def shape(tri):
 
 
 def kerb_label(n):
-    """A kerb's name on the map: the editor's 1ROAD_KERB_E_<road>_<n> as <road>.<n> (17.3: road 17's fourth kerb)."""
-    rest = n[len('1ROAD_KERB_'):] if n.startswith('1ROAD_KERB_') else n.replace('1ROAD_', 'R')
+    """A kerb's name on the map: the editor's 1KERB_KERB_E_<road>_<n> (1ROAD_KERB_ before its 0.3.0) as <road>.<n> (17.3:
+    road 17's fourth kerb); a flat kerb's dips (_DIPS, where the rain stands) are its own."""
+    n = n.removesuffix('_DIPS')
+    prefix = next((p for p in ('1KERB_KERB_', '1ROAD_KERB_') if n.startswith(p)), None)
+    rest = n[len(prefix):] if prefix else n.replace('1ROAD_', 'R')
     if rest.startswith('E_') and '_' in rest[2:]:
         road, i = rest[2:].rsplit('_', 1)
         return f'{road}.{i}'
@@ -111,7 +114,11 @@ def main(out):
         x, y = P([g.representative_point().coords[0]])[0]
         shown = name.replace('1ROAD_RUNOFF_', 'RUNOFF ').replace('1ROAD_PATH_', 'PATH ').replace('1ROAD_', 'R').replace('1KERB_', 'R')
         d.text((x, y), shown, font=name_font, fill=(30, 30, 30), anchor='mm', stroke_width=2, stroke_fill=(235, 235, 235))
-    for label, mat, tri in kerb_shapes:
+    labelled = set()
+    for label, mat, tri in sorted(kerb_shapes, key=lambda k: -len(k[2])):    # (each kerb named once, on its largest piece)
+        if label in labelled:
+            continue
+        labelled.add(label)
         c = tri.reshape(-1, 2)
         p = c[np.linalg.norm(c - c.mean(0), axis=1).argmin()]
         x, y = P([p])[0]
@@ -119,8 +126,8 @@ def main(out):
     # key
     d.rectangle((0, 0, W, 110), fill='white')
     d.text((20, 14), 'Techspeed Velopark: roads and kerbs by name', font=font(30, True), fill=(20, 20, 20))
-    d.text((20, 58), 'Roads are the 1ROAD_ meshes of track.kn5 (R17 = 1ROAD_17); kerbs are the 1ROAD_KERB_ meshes of '
-                     'track_kerbs.kn5, by their road and number (17.3 = 1ROAD_KERB_E_17_3), as the editor builds them. North up.',
+    d.text((20, 58), 'Roads are the 1ROAD_ meshes of track.kn5 (R17 = 1ROAD_17); kerbs are the 1KERB_KERB_ meshes of '
+                     'track_kerbs.kn5, by their road and number (17.3 = 1KERB_KERB_E_17_3), as the editor builds them. North up.',
            font=font(17), fill=(60, 60, 60))
     x = 20
     for col, what in [(ROAD, 'road'), (PAVING, 'paving')] + [KERBS[k] for k in KERBS if any(m == k for _, m, _ in kerb_shapes)]:

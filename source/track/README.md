@@ -1,25 +1,25 @@
 # Techspeed Velopark
 
-Version 0.8.5, by Alberto Wollmann Dietrich.
+Version 0.9.0, by Alberto Wollmann Dietrich.
 
-The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts, for Assetto Corsa, BeamNG.drive and rFactor 2.
+The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts, for Assetto Corsa and BeamNG.drive.
 
 ## Layouts
 
 | Layout | Length | Direction | Max karts |
 |---|---|---|---|
 | Techspeed Velopark 1000 | 1004 m | Clockwise | 24 |
-| Techspeed Velopark 1500 | 1517 m | Clockwise | 16 |
-| Techspeed Velopark 1500 Amateur | 1477 m | Clockwise | 16 |
-| Techspeed Velopark 1500 Short | 1129 m | Clockwise | 16 |
-| Techspeed Velopark 1500 Short Amateur | 1090 m | Clockwise | 16 |
-| Techspeed Velopark 1500 Short 2 | 1217 m | Clockwise | 16 |
-| Techspeed Velopark 1500 Short 2 Amateur | 1180 m | Clockwise | 16 |
-| Techspeed Velopark 1500 Hotlap | 1517 m | Clockwise | 36 |
-| Techspeed Velopark 2500 | 2541 m | Clockwise | 32 |
+| Techspeed Velopark 1500 | 1517 m | Clockwise | 36 |
+| Techspeed Velopark 1500 Amateur | 1477 m | Clockwise | 36 |
+| Techspeed Velopark 1500 Short | 1129 m | Clockwise | 36 |
+| Techspeed Velopark 1500 Short Amateur | 1090 m | Clockwise | 36 |
+| Techspeed Velopark 1500 Short 2 | 1217 m | Clockwise | 36 |
+| Techspeed Velopark 1500 Short 2 Amateur | 1179 m | Clockwise | 36 |
+| Techspeed Velopark 1500 Hotlap | 1517 m | Clockwise | 30 |
+| Techspeed Velopark 2500 | 2541 m | Clockwise | 30 |
 | Techspeed Velopark Kids | 227 m | Anticlockwise | 3 |
 
-Each pit box holds a team of two karts, so the number of karts is twice the number of boxes, except on the Kids layout. Techspeed Velopark 1500 is the championship layout, with its pits at the centre building. Techspeed Velopark 1500 Amateur is the rental layout with the easier inner corners, Techspeed Velopark 1500 Short turns in onto the S at the first link and skips the northern loop, and Techspeed Velopark 1500 Short Amateur is the same with the inner corners; Techspeed Velopark 1500 Short 2 and Short 2 Amateur turn in at the second link instead. Techspeed Velopark 1500 Hotlap has the same route as Techspeed Velopark 1500 with its pits at the long pit building.
+Techspeed Velopark 1500 is the championship layout, with its pits at the centre building. Techspeed Velopark 1500 Amateur is the rental layout with the easier inner corners, Techspeed Velopark 1500 Short turns in onto the S at the first link and skips the northern loop, and Techspeed Velopark 1500 Short Amateur is the same with the inner corners; Techspeed Velopark 1500 Short 2 and Short 2 Amateur turn in at the second link instead. Techspeed Velopark 1500 Hotlap has the same route as Techspeed Velopark 1500 with its pits at the long pit building.
 
 In hotlap mode you start just after the last sector line, so you reach the start line quickly and your first full lap is timed.
 
@@ -39,12 +39,11 @@ Drop `techspeed_velopark_beamng.zip` in BeamNG's `mods` folder as it is, without
 
 ### rFactor 2
 
-Copy the `techspeed_velopark` folder from `techspeed_velopark_rf2.7z` into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick the track there. When updating, delete the old folder first.
+This version has no rFactor 2 build: use 0.8.5's `techspeed_velopark_rf2.7z` from [its release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5).
 
 ## Known limits
 
 - The AI lines are generated from the track geometry, not recorded from a driven lap, so AI pace may need tuning.
-- rFactor 2: only in Mod Mode for now, not yet packed for rFactor 2's normal install.
 
 ## Credits
 
@@ -54,4 +53,8 @@ Changes made to the model: reduced to fewer sides with hidden faces removed, res
 
 Asphalt: ["Aerial Asphalt 01"](https://polyhaven.com/a/aerial_asphalt_01) by Rob Tuytel, and concrete pavers: ["Brick Pavement 03"](https://polyhaven.com/a/brick_pavement_03) by Charlotte Baglioni, both from Poly Haven, licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers.
+Trees: the bark from ["Bark Blue gum"](https://polyhaven.com/a/bark_bluegum) by Dimitrios Savva, and the leaves from ["Island Tree 01"](https://polyhaven.com/a/island_tree_01) by Rob Tuytel and Rico Cilliers and ["Tree Small 02"](https://polyhaven.com/a/tree_small_02) by Rico Cilliers, all from Poly Haven, licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Ground: grass, dirt and mud up close from ["Grass004"](https://ambientcg.com/view?id=Grass004) by ambientCG, and ["Red Dirt Mud 01"](https://polyhaven.com/a/red_dirt_mud_01) by Rob Tuytel and ["Muddy Tracks"](https://polyhaven.com/a/muddy_tracks) by Amal Kumar from Poly Haven; the paint's and kerbs' grain from Poly Haven's ["Concrete Floor Painted"](https://polyhaven.com/a/concrete_floor_painted) by Rob Tuytel; all licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics).

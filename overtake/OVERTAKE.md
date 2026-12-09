@@ -1,30 +1,30 @@
 Title: Techspeed Velopark
-Version: 0.8.0
+Version: 0.9.0
 Tag line: The Techspeed Velopark kart circuit in Nova Santa Rita, Brazil, with 10 layouts and a live start gantry.
 
 ----- paste everything below into the description -----
 
 [HEADING=1]Techspeed Velopark[/HEADING]
 
-The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts. Ten layouts, from a 227 m kids track to a 2.5 km endurance layout, on ground traced from satellite imagery.
+The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts. Ten layouts, from a 227 m kids track to a 2.5 km endurance layout, on the real ground's heights, with the land round it out to the horizon.
 
 [SCREENSHOT: ../docs/screens/ac/1-grid-night.jpg]
 
-[MEDIA=youtube]YOUTUBE_VIDEO_ID[/MEDIA]
+[MEDIA=youtube]BJ1y1BPEJmg[/MEDIA]
 
 [HEADING=2]Layouts[/HEADING]
 
 [TABLE]
 [TR][TH]Layout[/TH][TH]Length[/TH][TH]Direction[/TH][TH]Max karts[/TH][/TR]
 [TR][TD]Techspeed Velopark 1000[/TD][TD]1004 m[/TD][TD]Clockwise[/TD][TD]24[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500 Amateur[/TD][TD]1477 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500 Short[/TD][TD]1129 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500 Short Amateur[/TD][TD]1090 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500 Short 2[/TD][TD]1217 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500 Short 2 Amateur[/TD][TD]1180 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed Velopark 1500 Hotlap[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
-[TR][TD]Techspeed Velopark 2500[/TD][TD]2541 m[/TD][TD]Clockwise[/TD][TD]32[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Amateur[/TD][TD]1477 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short[/TD][TD]1129 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short Amateur[/TD][TD]1090 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short 2[/TD][TD]1217 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short 2 Amateur[/TD][TD]1179 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Hotlap[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]30[/TD][/TR]
+[TR][TD]Techspeed Velopark 2500[/TD][TD]2541 m[/TD][TD]Clockwise[/TD][TD]30[/TD][/TR]
 [TR][TD]Techspeed Velopark Kids[/TD][TD]227 m[/TD][TD]Anticlockwise[/TD][TD]3[/TD][/TR]
 [/TABLE]
 
@@ -52,7 +52,9 @@ The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-
 [*]Painted pit box brackets, with two karts per box.
 [*]Each layout closes its unused roads with cones that can be knocked over.
 [*]AI lines and pit lanes on every layout.
-[*]3D grass, rain effects and night lights with Custom Shaders Patch.
+[*]3D grass, rain effects and night lights with Custom Shaders Patch, and trees that sway in the wind.
+[*]The sun, moon and stars where they are over the real track.
+[*]Real grass, dirt and mud up close, with dark mud in the hollows where rain would stand.
 [/LIST]
 
 [SCREENSHOT: ../docs/screens/ac/2-night-overview.jpg]
@@ -71,5 +73,6 @@ Servers need this same version of the track. The Kids layout must be added to th
 
 [LIST]
 [*]Barrier tyre: [URL='https://sketchfab.com/3d-models/tire-44168cfdb8044ea8b242c1734d9cb3f9']"Tire"[/URL] by [URL='https://sketchfab.com/TahirNilin']TahirNilin[/URL], licensed under [URL='http://creativecommons.org/licenses/by/4.0/']CC Attribution 4.0[/URL]. Changes made to the model: reduced to fewer sides with hidden faces removed, rescaled, textures reduced in size, and the colour texture cleaned of dirt and stains.
-[*]Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers.
+[*]Asphalt, pavers, trees, grass, dirt and mud: scans from Poly Haven and ambientCG, licensed under [URL='https://creativecommons.org/publicdomain/zero/1.0/']CC0[/URL] (Aerial Asphalt 01, Brick Pavement 03, Bark Blue gum, Island Tree 01, Tree Small 02, Grass004, Red Dirt Mud 01, Muddy Tracks, Concrete Floor Painted).
+[*]Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics).
 [/LIST]

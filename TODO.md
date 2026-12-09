@@ -5,7 +5,6 @@
 - White lines along the track shown in full, joined where roads meet and following the track's edges.
 - The pit lanes' yellow lines along both sides, from the track to the pit boxes.
 - Tyre marks on the track.
-- Scenery far round the map.
 - The road out of the pits as the real one: light concrete where karts park, a yellow line, a yellow kerb with tyres and orange poles, and a narrow path to the track.
 - The storage building with kart parts and the helpers' karts, and the shed beside it with spare rental karts.
 - The 1000's pit lane climbing a ramp beside a retaining wall from the storage building up to the pits, so both tracks' pits stand at one height.
@@ -17,8 +16,8 @@
 
 ### rFactor 2
 
+- Back in the releases, with this version's ground, trees, lights and TV cameras: 0.9.0 has no rFactor 2 version.
 - The track packed for rFactor 2's normal install (MAS files and an rFCMP package), not only Mod Mode.
-- Trackside cameras for replays and TV views.
 - Smaller files: its models are about three times the size of Assetto Corsa's.
 
 ### Assetto Corsa EVO
