@@ -2,11 +2,20 @@
 
 ## Unreleased
 
+- The sun, moon and stars where they are over the real track, in BeamNG.drive and in Assetto Corsa.
+- Assetto Corsa: the grass no longer shines like metal in the sun.
+- BeamNG.drive: the floodlights come on as the sun goes down, as in Assetto Corsa, not only once it has set.
+- Bare ground is dry dirt, with dark mud in the hollows where rain would stand, in both games.
+- Real grass, dirt and mud up close on the ground, in both games, no longer a blur in Assetto Corsa.
+- The ground beside the roads is grass or brown bare earth, no longer grey like paving.
+- The painted lines and marks show the asphalt's fine grain up close, not a blur.
+- Assetto Corsa: the kerbs show a fine grain up close too.
 - The land round the track out to the horizon, so it no longer ends at the edge from up high.
 - BeamNG.drive: TV cameras in the races, as in Assetto Corsa's replays.
 - Techspeed's own logo and lettering on the banner, the pit building's signs and the start gantry's board.
 - The Techspeed logo for the track in Assetto Corsa and Content Manager, and on rFactor 2's loading screens.
 - Fuller, more real trees: eucalyptus with drooping leaves, broad leaf trees with rounded crowns.
+- Assetto Corsa with Custom Shaders Patch: the trees sway in the wind.
 - BeamNG.drive: grass grows on the ground round the track.
 - BeamNG.drive: the map and the compass point to the real north.
 - Assetto Corsa: no crash loading the 1000 with Custom Shaders Patch 0.2.

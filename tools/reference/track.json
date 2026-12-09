@@ -70865,6 +70865,11 @@
    "paint": "used",
    "rubber": "very_used"
   },
+  "place": {
+   "latitude": -29.821622,
+   "longitude": -51.323484,
+   "utc_offset": -3.0
+  },
   "layouts": {
    "vp_1000": {
     "grid": [

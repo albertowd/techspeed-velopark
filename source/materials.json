@@ -837,7 +837,7 @@
    "alpha": "opaque",
    "targets": {
     "ac": {
-     "shader": "ksPerPixelAT_NM",
+     "shader": "ksMultilayer_fresnel_nm",
      "blend": 0,
      "alpha_tested": 0,
      "depth_mode": 0,
@@ -865,6 +865,46 @@
       [
        "ksAlphaRef",
        0.5
+      ],
+      [
+       "multR",
+       0.5
+      ],
+      [
+       "multG",
+       0.5
+      ],
+      [
+       "multB",
+       0.5
+      ],
+      [
+       "multA",
+       0.5
+      ],
+      [
+       "magicMult",
+       2
+      ],
+      [
+       "fresnelC",
+       0
+      ],
+      [
+       "fresnelEXP",
+       5
+      ],
+      [
+       "fresnelMaxLevel",
+       0
+      ],
+      [
+       "tarmacSpecularMultiplier",
+       0
+      ],
+      [
+       "detailNMMult",
+       1
       ]
      ],
      "textures": [
@@ -874,8 +914,33 @@
        "kerb_concrete.dds"
       ],
       [
-       "txNormal",
+       "txMask",
        1,
+       "KerbMask.png"
+      ],
+      [
+       "txDetailR",
+       2,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailG",
+       3,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailB",
+       4,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailA",
+       5,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailNM",
+       21,
        "kerb_concrete_nm.dds"
       ]
      ],
@@ -888,6 +953,10 @@
        0.3,
        0.2
       ]
+     },
+     "rest": {
+      "multA": "0000003f0000003f00000000000000000000000000000000000000000000000000000000",
+      "detailNMMult": "0000803f0000803f00000000000000000000000000000000000000000000000000000000"
      }
     }
    },
@@ -900,7 +969,7 @@
    "alpha": "opaque",
    "targets": {
     "ac": {
-     "shader": "ksPerPixelAT_NM",
+     "shader": "ksMultilayer_fresnel_nm",
      "blend": 0,
      "alpha_tested": 0,
      "depth_mode": 0,
@@ -928,6 +997,46 @@
       [
        "ksAlphaRef",
        0.5
+      ],
+      [
+       "multR",
+       0.5
+      ],
+      [
+       "multG",
+       0.5
+      ],
+      [
+       "multB",
+       0.5
+      ],
+      [
+       "multA",
+       0.5
+      ],
+      [
+       "magicMult",
+       2
+      ],
+      [
+       "fresnelC",
+       0
+      ],
+      [
+       "fresnelEXP",
+       5
+      ],
+      [
+       "fresnelMaxLevel",
+       0
+      ],
+      [
+       "tarmacSpecularMultiplier",
+       0
+      ],
+      [
+       "detailNMMult",
+       1
       ]
      ],
      "textures": [
@@ -937,8 +1046,33 @@
        "kerb_floor.dds"
       ],
       [
-       "txNormal",
+       "txMask",
        1,
+       "KerbMask.png"
+      ],
+      [
+       "txDetailR",
+       2,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailG",
+       3,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailB",
+       4,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailA",
+       5,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailNM",
+       21,
        "kerb_floor_nm.dds"
       ]
      ],
@@ -951,6 +1085,10 @@
        0.3,
        0.2
       ]
+     },
+     "rest": {
+      "multA": "0000003f0000003f00000000000000000000000000000000000000000000000000000000",
+      "detailNMMult": "0000803f0000803f00000000000000000000000000000000000000000000000000000000"
      }
     }
    },
@@ -963,7 +1101,7 @@
    "alpha": "opaque",
    "targets": {
     "ac": {
-     "shader": "ksPerPixelAT_NM",
+     "shader": "ksMultilayer_fresnel_nm",
      "blend": 0,
      "alpha_tested": 0,
      "depth_mode": 0,
@@ -991,6 +1129,46 @@
       [
        "ksAlphaRef",
        0.5
+      ],
+      [
+       "multR",
+       0.5
+      ],
+      [
+       "multG",
+       0.5
+      ],
+      [
+       "multB",
+       0.5
+      ],
+      [
+       "multA",
+       0.5
+      ],
+      [
+       "magicMult",
+       2
+      ],
+      [
+       "fresnelC",
+       0
+      ],
+      [
+       "fresnelEXP",
+       5
+      ],
+      [
+       "fresnelMaxLevel",
+       0
+      ],
+      [
+       "tarmacSpecularMultiplier",
+       0
+      ],
+      [
+       "detailNMMult",
+       1
       ]
      ],
      "textures": [
@@ -1000,8 +1178,33 @@
        "kerb_ramp.dds"
       ],
       [
-       "txNormal",
+       "txMask",
        1,
+       "KerbMask.png"
+      ],
+      [
+       "txDetailR",
+       2,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailG",
+       3,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailB",
+       4,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailA",
+       5,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailNM",
+       21,
        "kerb_ramp_nm.dds"
       ]
      ],
@@ -1014,6 +1217,10 @@
        0.3,
        0.2
       ]
+     },
+     "rest": {
+      "multA": "0000003f0000003f00000000000000000000000000000000000000000000000000000000",
+      "detailNMMult": "0000803f0000803f00000000000000000000000000000000000000000000000000000000"
      }
     }
    },
@@ -1026,7 +1233,7 @@
    "alpha": "opaque",
    "targets": {
     "ac": {
-     "shader": "ksPerPixelAT_NM",
+     "shader": "ksMultilayer_fresnel_nm",
      "blend": 0,
      "alpha_tested": 0,
      "depth_mode": 0,
@@ -1054,6 +1261,46 @@
       [
        "ksAlphaRef",
        0.5
+      ],
+      [
+       "multR",
+       0.5
+      ],
+      [
+       "multG",
+       0.5
+      ],
+      [
+       "multB",
+       0.5
+      ],
+      [
+       "multA",
+       0.5
+      ],
+      [
+       "magicMult",
+       2
+      ],
+      [
+       "fresnelC",
+       0
+      ],
+      [
+       "fresnelEXP",
+       5
+      ],
+      [
+       "fresnelMaxLevel",
+       0
+      ],
+      [
+       "tarmacSpecularMultiplier",
+       0
+      ],
+      [
+       "detailNMMult",
+       1
       ]
      ],
      "textures": [
@@ -1063,8 +1310,33 @@
        "kerb_round.dds"
       ],
       [
-       "txNormal",
+       "txMask",
        1,
+       "KerbMask.png"
+      ],
+      [
+       "txDetailR",
+       2,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailG",
+       3,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailB",
+       4,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailA",
+       5,
+       "KerbGrain.dds"
+      ],
+      [
+       "txDetailNM",
+       21,
        "kerb_ramp_nm.dds"
       ]
      ],
@@ -1077,6 +1349,10 @@
        0.3,
        0.2
       ]
+     },
+     "rest": {
+      "multA": "0000003f0000003f00000000000000000000000000000000000000000000000000000000",
+      "detailNMMult": "0000803f0000803f00000000000000000000000000000000000000000000000000000000"
      }
     }
    },
@@ -1802,7 +2078,7 @@
      }
     }
    },
-   "metres": 30.0,
+   "metres": 5,
    "surface": "asphalt",
    "roughness": "scan_tarmac_dark_rough.png",
    "covers_grass": true
@@ -1909,7 +2185,7 @@
      }
     }
    },
-   "metres": 30.0,
+   "metres": 5,
    "surface": "asphalt",
    "roughness": "scan_tarmac_light_rough.png",
    "covers_grass": true
@@ -3059,35 +3335,35 @@
       ],
       [
        "ksSpecular",
-       0.10000000149011612
+       0.02
       ],
       [
        "ksSpecularEXP",
-       6
+       10
       ],
       [
        "ksEmissive",
-       0
+       0.0
       ],
       [
        "ksAlphaRef",
-       1
+       1.0
       ],
       [
        "multR",
-       706.6666666666666
+       0.7142857142857143
       ],
       [
        "multG",
-       530
+       0.6666666666666666
       ],
       [
        "multB",
-       530
+       0.6666666666666666
       ],
       [
        "multA",
-       530
+       0.4444444444444444
       ],
       [
        "magicMult",
@@ -3107,29 +3383,32 @@
       [
        "txMask",
        1,
-       "GroundGeneratedMask.png"
+       "GroundGeneratedMask.dds"
       ],
       [
        "txDetailR",
        2,
-       "GroundDetailGrass.png"
+       "GroundGrass.dds"
       ],
       [
        "txDetailG",
        3,
-       "GroundDetailSand.png"
+       "GroundDirt.dds"
       ],
       [
        "txDetailB",
        4,
-       "GroundDetailGravel.png"
+       "GroundDirt.dds"
       ],
       [
        "txDetailA",
        5,
-       "GroundDetailGravel.png"
+       "GroundMud.dds"
       ]
-     ]
+     ],
+     "rest": {
+      "multA": "398ee33e398ee33e00000000000000000000000000000000000000000000000000000000"
+     }
     }
    },
    "surface": "grass"
@@ -3154,11 +3433,11 @@
       ],
       [
        "ksSpecular",
-       0.10000000149011612
+       0.02
       ],
       [
        "ksSpecularEXP",
-       6.0
+       10
       ],
       [
        "ksEmissive",
@@ -3199,11 +3478,11 @@
       ],
       [
        "ksSpecular",
-       0.10000000149011612
+       0.02
       ],
       [
        "ksSpecularEXP",
-       6.0
+       10
       ],
       [
        "ksEmissive",
@@ -3439,19 +3718,7 @@
    "normal": false
   },
   "GroundGeneratedMask.png": {
-   "ac": "DXT1",
-   "normal": false
-  },
-  "GroundDetailGrass.png": {
-   "ac": "DXT1",
-   "normal": false
-  },
-  "GroundDetailSand.png": {
-   "ac": "DXT1",
-   "normal": false
-  },
-  "GroundDetailGravel.png": {
-   "ac": "DXT1",
+   "ac": "DXT5",
    "normal": false
   },
   "FarGround.jpg": {
@@ -3459,6 +3726,22 @@
    "normal": false
   },
   "FarGround_2.jpg": {
+   "ac": "DXT1",
+   "normal": false
+  },
+  "GroundGrass.png": {
+   "ac": "DXT1",
+   "normal": false
+  },
+  "GroundDirt.png": {
+   "ac": "DXT1",
+   "normal": false
+  },
+  "GroundMud.png": {
+   "ac": "DXT1",
+   "normal": false
+  },
+  "KerbGrain.png": {
    "ac": "DXT1",
    "normal": false
   }
