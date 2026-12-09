@@ -1,5 +1,6 @@
 """Read and write Assetto Corsa kn5 models (version 6), keeping raw blocks for copying."""
-import io, struct
+import io
+import struct
 
 import numpy as np
 from PIL import Image
@@ -212,7 +213,7 @@ def mesh_block(name, pos, normals, uvs, material, cast_shadows=False, lod_out=0.
     tan = np.where(ln > 1e-9, tan / np.maximum(ln, 1e-9), np.array([1., 0, 0]))
     rec = np.hstack([pos, normals, uvs, tan]).astype('<f4')
     key = np.round(rec[:, :8], 5)
-    uniq, first, inv = np.unique(key, axis=0, return_index=True, return_inverse=True)
+    _uniq, first, inv = np.unique(key, axis=0, return_index=True, return_inverse=True)
     verts = rec[first]
     idx = inv.ravel().astype('<u2')
     assert len(verts) < 65536, name

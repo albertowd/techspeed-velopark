@@ -1,4 +1,4 @@
-# secrets
+# secrets: the Google API key and the SonarQube scanner token (docker-compose.yml)
 .env
 
 # build output: rebuilt tracks, logs, release archives
@@ -6,23 +6,24 @@ build/
 *.7z
 *.zip
 
-# made by the tools, kept locally so the tools run without remaking them
-tools/render/
+# the track's models as the editor's build makes them from source/ on every build (the Release action builds them again)
+track/models/
 
-# Python
+# Python: the tools' packages (tools/requirements.txt) in a local .venv
 __pycache__/
 *.pyc
 .venv/
 venv/
 
-# the raw satellite pictures surroundings.jpg is laid from (68 MB); kept locally, fetched again by tools/surroundings.py photo
-tools/reference/surroundings/tiles/
-
-# the scanned materials tools/scan_materials.py fetches from Poly Haven (CC0); kept locally, fetched again when missing
+# Poly Haven's scans (CC0) the editor's scripts/trees.ts paints the trees' textures from; fetched again when missing
 tools/reference/materials/
 
-# the raw satellite pictures tools/ground_photo.py lays over the ground photo; kept locally, fetched again when missing
+# what the tools taken out in 0.9.0 (in the history before it) kept on disk: their renders and the raw satellite
+# pictures they laid; nothing reads them any more, and they can be deleted
+tools/render/
+tools/reference/surroundings/tiles/
 tools/reference/ground_photo/tiles/
 
-# the track's models as the editor's build makes them from source/ on every build (the Release action builds them again)
-track/models/
+# SonarQube's work folder, and Ruff's cache
+.scannerwork/
+.ruff_cache/

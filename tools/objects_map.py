@@ -8,7 +8,9 @@ too many to draw each); the buildings, tyre walls, fences, gates, light poles, g
 marshal posts, flagpoles, banners and signs are drawn each, named as the editor names them (its
 objects' names: TYRES_50, POLE_3, BUILDING_RACE_CONTROL).
 """
-import json, os, sys
+import json
+import os
+import sys
 
 import numpy as np
 from PIL import Image, ImageDraw
@@ -94,7 +96,8 @@ def main(out):
     objects = track['objects']['objects']
 
     # the trees: their crowns where the editor plants them
-    crowns = [Polygon(np.c_[np.cos(a), np.sin(a)] * next((r for k, r in CROWNS.items() if t['model'].startswith(k)), 3.) * t.get('scale', 1.)
+    crowns = [Polygon(np.c_[np.cos(a), np.sin(a)] * next((r for k, r in CROWNS.items() if t['model'].startswith(k)), 3.)
+                      * t.get('scale', 1.)
                       + (t['x'], t['z']))
               for t in track.get('trees', []) for a in [np.linspace(0, 2 * np.pi, 10, endpoint=False)]]
     fill(d, unary_union(crowns), COLOURS['trees'])
@@ -135,7 +138,7 @@ def main(out):
             px, py = to_px(*P[0])
             d.ellipse((px - 3, py - 3, px + 3, py + 3), fill=COLOURS['cone'], outline=(90, 40, 0))
         elif model.startswith('fence'):
-            for a, b in zip(P[:-1], P[1:]):
+            for a, b in zip(P[:-1], P[1:], strict=True):
                 d.line([to_px(*a), to_px(*b)], fill=COLOURS['fence'], width=3)
             labels.append((name, *middle_of(P), 10, COLOURS['fence'], True))
         elif model.endswith('gate'):

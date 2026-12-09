@@ -1,7 +1,8 @@
 """Draw the track from above with the name of every road and kerb on it, to talk about them by
 name: python tools/track_map.py [out.png]. Reads the Assetto Corsa build in build/ac (python
 the Top Race Editor builds it), north up, as it lies on the ground (tools/compass.py)."""
-import os, sys
+import os
+import sys
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -108,8 +109,8 @@ def main(out):
         if g.area < 2:
             continue
         x, y = P([g.representative_point().coords[0]])[0]
-        d.text((x, y), name.replace('1ROAD_RUNOFF_', 'RUNOFF ').replace('1ROAD_PATH_', 'PATH ').replace('1ROAD_', 'R').replace('1KERB_', 'R'), font=name_font, fill=(30, 30, 30), anchor='mm',
-               stroke_width=2, stroke_fill=(235, 235, 235))
+        shown = name.replace('1ROAD_RUNOFF_', 'RUNOFF ').replace('1ROAD_PATH_', 'PATH ').replace('1ROAD_', 'R').replace('1KERB_', 'R')
+        d.text((x, y), shown, font=name_font, fill=(30, 30, 30), anchor='mm', stroke_width=2, stroke_fill=(235, 235, 235))
     for label, mat, tri in kerb_shapes:
         c = tri.reshape(-1, 2)
         p = c[np.linalg.norm(c - c.mean(0), axis=1).argmin()]

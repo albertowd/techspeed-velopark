@@ -32,3 +32,6 @@ down the middle with the paddock and its buildings between them, the industry's 
 yards, the car parks (the big one with the grass round its trees, the paved one by the karting),
 the pond, and the kart track on the right with its paddock building and the rows of eucalyptus
 along the road south of it all.
+
+Photos of the track's parts, to model them from: `pole.jpeg`, a light pole; `rumble_floor.jpeg`, a floor kerb;
+`rumble_with_concrete.jpeg`, a ramp kerb with its concrete; `start_panel.jpeg`, the start gantry's panel.

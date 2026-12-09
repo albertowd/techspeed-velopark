@@ -4,32 +4,32 @@
 
 .DESCRIPTION
     Updates the version of the track in its sources, source\track: in its README,
-    the layout files and the Custom Shaders Patch config. Then builds the three games
-    from the sources with the Top Race Editor, and packs and tests
-    build\dist\techspeed_velopark_ac.7z for Assetto Corsa,
-    build\dist\techspeed_velopark_beamng.zip for BeamNG.drive and
-    build\dist\techspeed_velopark_rf2.7z for rFactor 2. Their names are the
-    same in every version, so a new archive replaces the old one.
+    the layout files and the Custom Shaders Patch config. Then builds Assetto Corsa and
+    BeamNG.drive from the sources with the Top Race Editor, which packs
+    build\dist\techspeed_velopark_ac.7z and build\dist\techspeed_velopark_beamng.zip.
+    Their names are the same in every version, so a new archive replaces the old one.
+    rFactor 2 is left out: the editor builds it only where rFactor 2 is installed (its
+    ModMgr), so its Build dialog, or --games rf2, builds it there.
 
     Add a "## <version>" section to CHANGELOG.md first: the release
     stops without one. Then commit, tag v<version> and push the tag: the Release
-    action builds the same three archives from the sources and attaches them to a
+    action builds the same archives from the sources and attaches them to a
     GitHub release, ready to upload to overtake.gg.
 
 .EXAMPLE
-    .\release.ps1 -Version 0.8.0
-    Updates the version and builds the three archives.
+    .\release.ps1 -Version 0.9.0
+    Updates the version and builds the archives.
 
 .EXAMPLE
-    .\release.ps1 -Version 0.8.0 -Install
+    .\release.ps1 -Version 0.9.0 -Install
     Also copies the track into Assetto Corsa.
 
 .EXAMPLE
-    .\release.ps1 -Version 0.8.0 -SkipBuild
+    .\release.ps1 -Version 0.9.0 -SkipBuild
     Only updates the version: the Release action builds the archives.
 
 .EXAMPLE
-    .\release.ps1 -Version 0.8.0 -DryRun
+    .\release.ps1 -Version 0.9.0 -DryRun
     Shows what would change and touches nothing.
 
 #>
@@ -109,12 +109,8 @@ $build = Join-Path $root 'build'
 $dist = Join-Path $build 'dist'
 $archive = Join-Path $dist "${trackName}_ac.7z"
 $beamng = Join-Path $dist "${trackName}_beamng.zip"
-$rf2 = Join-Path $dist "${trackName}_rf2.7z"
 
 if (-not $SkipBuild) {
-    $sevenZip = (Get-Command 7z -ErrorAction SilentlyContinue).Source
-    if (-not $sevenZip) { $sevenZip = 'C:\Program Files\7-Zip\7z.exe' }
-    if (-not (Test-Path $sevenZip)) { throw '7-Zip not found.' }
     $found = Find-Editor
     if ($found.Program) { Write-Host "Editor: $($found.Program)" } else { Write-Host "Editor: $($found.Project) (npm run build-track)" }
 
@@ -143,10 +139,10 @@ if ($SkipBuild) {
     return
 }
 
-# The three games from the sources, everything made again as the Release action does; the
+# Assetto Corsa and BeamNG.drive from the sources, everything made again as the Release action does; the
 # editor packs the Assetto Corsa and BeamNG.drive archives itself. -Install copies the track
 # into the folder -GameTracks names.
-$buildArgs = @('--build', '--project', $root, '--games', 'ac,beamng,rf2', '--all')
+$buildArgs = @('--build', '--project', $root, '--games', 'ac,beamng', '--all')
 if ($Install) { $buildArgs += '--install' }
 $env:AC_TRACKS = $GameTracks
 if ($found.Program) {
@@ -163,24 +159,7 @@ if ($code -ne 0) { throw "The build failed with exit code $code." }
 if (-not (Test-Path $archive)) { throw "The build did not make $archive." }
 if (-not (Test-Path $beamng)) { throw "The build did not make $beamng." }
 
-# rFactor 2's location, built beside the final name, so a failed pack leaves the old archive intact.
-$location = Join-Path $build "rf2\Locations\$trackName"
-if (-not (Test-Path $location)) { throw "The build did not make $location." }
-$temp = "$rf2.new"
-if (Test-Path $temp) { Remove-Item -LiteralPath $temp -Confirm:$false }
-Push-Location (Join-Path $build 'rf2\Locations')
-try {
-    & $sevenZip a -t7z -mx=9 $temp $trackName | Out-Null
-    if ($LASTEXITCODE -ne 0) { throw "7-Zip failed with exit code $LASTEXITCODE." }
-}
-finally {
-    Pop-Location
-}
-& $sevenZip t $temp | Out-Null
-if ($LASTEXITCODE -ne 0) { throw 'The archive failed its test.' }
-Move-Item -LiteralPath $temp -Destination $rf2 -Force
-
-foreach ($a in @($archive, $beamng, $rf2)) {
+foreach ($a in @($archive, $beamng)) {
     Write-Host ("Built {0} ({1:N1} MB)" -f $a, ((Get-Item $a).Length / 1MB))
 }
 Write-Host "Next: commit, then 'git tag v$Version' and 'git push origin main v$Version' to publish it."
