@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Every layout's lap split into three sectors of the same length.
+- Assetto Corsa: the track maps of 1000, 1500, 1500 Hotlap, 2500 and Kids show the start and the sectors where they are.
+
 ## 0.9.0
 
 - The sun, moon and stars where they are over the real track, in BeamNG.drive and in Assetto Corsa.

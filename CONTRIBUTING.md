@@ -133,6 +133,7 @@ py -3.13 -m venv .venv
 |---|---|
 | `python tools/track_map.py` | Draws `docs/track_map.png` (see [Track map](#track-map)). |
 | `python tools/objects_map.py` | Draws `docs/objects_map.png` (see [Objects map](#objects-map)). |
+| `python tools/ac_map.py [layout ...]` | Draws the map Assetto Corsa shows in its track map app into `source/track/<layout>` (`map.png` and `data/map.ini`), from the layout's fast line and timing gates in `track.json`: the lap, its start line and its sectors' lines. Run it again for a layout when one of those changes, then build. It needs no build. |
 | `python tools/techspeed_brand.py` | Draws Techspeed's brand as techspeedkart.com has it: the red T (the site's icon), TECHSPEED in its wordmark's face (Orbitron Black 1.3 times wide, the free match of the Eurostile Extended Black on the karts; the fonts and their licences in `tools/fonts/`) and the navy and red KART EQUIPMENT badge. It writes the track's logo and icon, `source/track/ui/logo.png` and `icon.png`, which the editor gives every game. The same file is in techspeed-kart and techspeed-taruma. |
 | `python tools/social_preview.py <screenshot> [--x 0.5]` | Makes `docs/social_preview.jpg`, the repository's picture on GitHub (1280 by 640), from a screenshot of the track: cut to it, with the Techspeed badge and the track's name across its foot. |
 | `python tools/brand_textures.py` | Letters the start gantry board's ends with the brand (`source/textures/GantryBoard.png` and `GantryStill.png`). |
