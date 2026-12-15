@@ -54,7 +54,7 @@ Download the latest version from [GitHub's releases](https://github.com/albertow
 
 - `techspeed_velopark_ac.7z` for Assetto Corsa;
 - `techspeed_velopark_beamng.zip` for BeamNG.drive;
-- `techspeed_velopark_rf2.7z` for rFactor 2, from [0.8.5's release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5): 0.9.0 has no rFactor 2 version.
+- `techspeed_velopark_rf2.7z` for rFactor 2, from [0.8.5's release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5): the releases since 0.9.0 have no rFactor 2 version.
 
 They have the same names in every version, so a new download replaces the old one.
 
@@ -76,7 +76,7 @@ Drop the zip in BeamNG's `mods` folder as it is, without unzipping it, and pick 
 
 ### rFactor 2
 
-The rFactor 2 version is 0.8.5's for now ([its release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5)): it is left out of 0.9.0, as the track's editor now builds it only where rFactor 2 is installed. It runs in rFactor 2's Mod Mode. Unpack the 7z and copy its `techspeed_velopark` folder into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick Techspeed Velopark. Every layout is there, with its AI lines, pit lane and timing. The start lights on the gantries light one by one and go out at the start, the gantry's board shows the track's and the layout's names, and the floodlights come on at night. When updating, delete the old folder first.
+The rFactor 2 version is 0.8.5's for now ([its release](https://github.com/albertowd/techspeed-velopark/releases/tag/v0.8.5)): it is left out since 0.9.0, as the track's editor now builds it only where rFactor 2 is installed. It runs in rFactor 2's Mod Mode. Unpack the 7z and copy its `techspeed_velopark` folder into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick Techspeed Velopark. Every layout is there, with its AI lines, pit lane and timing. The start lights on the gantries light one by one and go out at the start, the gantry's board shows the track's and the layout's names, and the floodlights come on at night. When updating, delete the old folder first.
 
 ## Known limits
 

@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.9.1
 
+- Green paint round the south straight's flat kerb, from the track's edge to the pit lane's white line and up to the yellow line, worn as the real one.
 - Every layout's lap split into three sectors of the same length.
 - Assetto Corsa: the track maps of 1000, 1500, 1500 Hotlap, 2500 and Kids show the start and the sectors where they are.
 

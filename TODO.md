@@ -16,7 +16,7 @@
 
 ### rFactor 2
 
-- Back in the releases, with this version's ground, trees, lights and TV cameras: 0.9.0 has no rFactor 2 version.
+- Back in the releases, with this version's ground, trees, lights and TV cameras: the releases since 0.9.0 have none.
 - The track packed for rFactor 2's normal install (MAS files and an rFCMP package), not only Mod Mode.
 - Smaller files: its models are about three times the size of Assetto Corsa's.
 
