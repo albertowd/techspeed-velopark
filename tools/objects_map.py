@@ -109,6 +109,8 @@ def main(out):
         if not m['visible'] or not n.startswith(('1ROAD', '1KERB')):
             continue
         t = flat_triangles(m)
+        # (the roads and paving past the picture's edge left out)
+        t = t[((t > (X0, Z0)).any(1) & (t < (X1, Z1)).any(1)).all(1)]
         if not len(t):
             continue
         kind = 'dirt' if mat == 'OutDirt' else 'water' if mat == 'OutWater' else 'paving' if mat in ('Pavers', 'OutTurf') else 'road'

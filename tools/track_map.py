@@ -19,7 +19,8 @@ SCALE = 9.            # pixels a metre
 GRASS, ROAD, PADDOCK, PAVING = (196, 214, 170), (150, 150, 150), (178, 172, 160), (206, 200, 186)
 KERBS = {'KerbConcrete': ((40, 90, 200), 'concrete kerb'), 'KerbRamp': ((214, 50, 50), 'ramp kerb'),
          'KerbFloor': ((230, 140, 20), 'floor kerb'),
-         'KerbRound': ((235, 195, 0), 'round kerb'), 'Rumble1': ((200, 60, 200), 'old kerb')}
+         'KerbRound': ((235, 195, 0), 'round kerb'), 'KerbPavers': ((110, 125, 60), 'grass pavers'),
+         'Rumble1': ((200, 60, 200), 'old kerb')}
 
 
 def font(size, bold=False):
@@ -46,8 +47,9 @@ def shape(tri):
 
 def kerb_label(n):
     """A kerb's name on the map: the editor's 1KERB_KERB_E_<road>_<n> (1ROAD_KERB_ before its 0.3.0) as <road>.<n> (17.3:
-    road 17's fourth kerb); a flat kerb's dips (_DIPS, where the rain stands) are its own."""
-    n = n.removesuffix('_DIPS')
+    road 17's fourth kerb); a flat kerb's dips (_DIPS, where the rain stands) and the grass pavers behind a ramp (_PAVERS)
+    are its own."""
+    n = n.removesuffix('_DIPS').removesuffix('_PAVERS')
     prefix = next((p for p in ('1KERB_KERB_', '1ROAD_KERB_') if n.startswith(p)), None)
     rest = n[len(prefix):] if prefix else n.replace('1ROAD_', 'R')
     if rest.startswith('E_') and '_' in rest[2:]:
@@ -76,7 +78,8 @@ def main(out):
                 t = triangles(m)
                 if len(t):
                     paving.append((n if 'PATCH' not in n and 'PAVERS' not in n else None, t))
-            elif n.startswith('1ROAD') and mat.startswith('Tarmac'):
+            # (the car circuit's, the car parks' and the streets' plain asphalt, Tarmac Wide, is left out)
+            elif n.startswith('1ROAD') and mat.startswith('Tarmac') and mat != 'Tarmac Wide':
                 t = triangles(m)
                 if len(t):
                     roads.append((n, t))
@@ -115,7 +118,8 @@ def main(out):
         shown = name.replace('1ROAD_RUNOFF_', 'RUNOFF ').replace('1ROAD_PATH_', 'PATH ').replace('1ROAD_', 'R').replace('1KERB_', 'R')
         d.text((x, y), shown, font=name_font, fill=(30, 30, 30), anchor='mm', stroke_width=2, stroke_fill=(235, 235, 235))
     labelled = set()
-    for label, mat, tri in sorted(kerb_shapes, key=lambda k: -len(k[2])):    # (each kerb named once, on its largest piece)
+    # (each kerb named once, on its largest piece, on its pavers last)
+    for label, mat, tri in sorted(kerb_shapes, key=lambda k: (k[1] == 'KerbPavers', -len(k[2]))):
         if label in labelled:
             continue
         labelled.add(label)

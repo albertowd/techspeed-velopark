@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.0
+
+- The car circuit and the drag strip beside the kart tracks, with their paddock, as plain asphalt.
+- The car parks, the yards south of the track, the highway with its ramps, and the roads round it.
+- Grass right up to the kerbs all round the tracks, as at the real ones, no longer bare earth in patches.
+- The grass, woods and fields in their real greens, no longer bluish.
+- The pond by the highway.
+- The pit building's gables as the real ones: big dark panels lettered curta VENCER and TECHSPEED over the open bays, a white wall between them.
+- North of the pit building as it stands: the white tent with its low peaked roof, and the grey block store with its red doors.
+- Asphalt between the two pit lanes, under the pit building's roof and the tent, no longer grass.
+- A red and black Techspeed banner on the grass by the tent, and flags on the flagpoles.
+- The marshals' gazebos at the two starts: the cream one with its vented top at the 1500's, a tractor tyre beside it, the white one at the 1000's.
+- The pit boxes of the 1500 and the 1000 inside their lanes' yellow lines, none on the pit exit's curve.
+- Grass pavers behind seven kerbs of the 1000, as at the real one: worn concrete blocks with earth and grass in their holes.
+- The grass behind the kerbs level with their outer edge: a kart that runs wide rolls onto it and back, no longer caught on a step.
+
 ## 0.9.1
 
 - Green paint round the south straight's flat kerb, from the track's edge to the pit lane's white line and up to the yellow line, worn as the real one.

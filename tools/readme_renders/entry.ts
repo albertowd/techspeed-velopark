@@ -31,7 +31,21 @@ async function main() {
 	const lines = new Map(layouts.map((l) => [l, lineOf(l)]));
 	const gantry = layoutViews(scene, drawn, lines, SIZE);
 
-
+	// (or the views of a file instead, TRACK_VIEWS: {"out": folder, "layout": "vp_1500", "views": [{"name", "eye": [x, y, z], "target", "fov"}]}, in the
+	// track's metres: to check a part of the track by eye against a photo)
+	const asked = process.env.TRACK_VIEWS;
+	if (asked) {
+		const job = JSON.parse(readFileSync(asked, "utf8")) as { out: string; layout?: string; views: { name: string; eye: V3; target: V3; fov: number }[] };
+		const light = overview(lines.get("vp_2500") as V3[], { size: SIZE });
+		const models = drawn[job.layout ?? "vp_1500"] as string[];
+		const made = await render(
+			scene,
+			job.views.map((v): Shot => ({ ...light, eye: v.eye, target: v.target, fov: v.fov, models, size: SIZE, format: "jpeg" })),
+		);
+		made.forEach((b, i) => writeFileSync(`${job.out}/${job.views[i]?.name}.jpg`, b));
+		console.log(`rendered ${made.length} to ${job.out}`);
+		return;
+	}
 
 	const shots: [string, View, string][] = [
 		["1-overview", overview(lines.get("vp_2500") as V3[], { size: SIZE, pitch: 38, margin: 0.04 }), "vp_2500"],

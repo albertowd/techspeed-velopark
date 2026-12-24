@@ -83,6 +83,11 @@
    "file": "paddock_platform.npz"
   },
   {
+   "name": "the ground level under the tent north of the pit building, out past its north edge (tools/tent_pad.py)",
+   "type": "raster",
+   "file": "tent_pad.npz"
+  },
+  {
    "name": "the jump where the Short 2 link meets the 1500",
    "type": "raster",
    "file": "short_2_jump.npz"
@@ -97,7 +102,7 @@
   ],
   "pictures": [
    {
-    "file": "tools/reference/surroundings/far_middle.jpg",
+    "file": "tools/reference/surroundings/far_middle_covers.jpg",
     "area_x_z": [
      [
       -4096,
@@ -110,7 +115,7 @@
     ]
    },
    {
-    "file": "tools/reference/surroundings/far_outer.jpg",
+    "file": "tools/reference/surroundings/far_outer_covers.jpg",
     "area_x_z": [
      [
       -16384,

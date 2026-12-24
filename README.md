@@ -25,11 +25,14 @@ The track as the Top Race Editor renders it from the build, the same in every ga
 
 ### Screenshots
 
-In the games, from 0.9.0 (frames of the video above):
+In the games, from 0.10.0, with Techspeed's rental karts:
 
 | Assetto Corsa | BeamNG.drive |
 |---|---|
-| ![The grid at night in Assetto Corsa](docs/screens/ac/1-grid-night.jpg) | ![The grid at night in BeamNG.drive](docs/screens/beamng/2-grid-night.jpg) |
+| ![The 1500's start and its gantry in Assetto Corsa](docs/screens/ac/1-start.jpg) | ![The 1500's start and its gantry in BeamNG.drive](docs/screens/beamng/1-start.jpg) |
+| ![The track from above in Assetto Corsa](docs/screens/ac/2-overview.jpg) | ![The track from above in BeamNG.drive](docs/screens/beamng/2-overview.jpg) |
+| ![A kart through a corner of the 1500 in Assetto Corsa](docs/screens/ac/3-corner.jpg) | ![A kart through a corner of the 1500 in BeamNG.drive](docs/screens/beamng/3-corner.jpg) |
+| ![The 1500's start at night in Assetto Corsa](docs/screens/ac/4-night.jpg) | ![The 1500's start at night in BeamNG.drive](docs/screens/beamng/4-night.jpg) |
 
 ## Layouts
 
@@ -85,7 +88,7 @@ The rFactor 2 version is 0.8.5's for now ([its release](https://github.com/alber
 
 ## Track map
 
-Every road and kerb of the track by name (`R17` is road 17, and `17.3` is road 17's kerb number 3), to point at one when reporting a problem. Blue kerbs are concrete, red ones painted ramps, yellow ones round kerbs, and orange ones floor kerbs. North is up.
+Every road and kerb of the track by name (`R17` is road 17, and `17.3` is road 17's kerb number 3), to point at one when reporting a problem. Blue kerbs are concrete, red ones painted ramps, yellow ones round kerbs, and orange ones floor kerbs; green strips are grass pavers. North is up.
 
 [![Track map](docs/track_map.png)](docs/track_map.png)
 
@@ -105,7 +108,7 @@ Trees: the bark from ["Bark Blue gum"](https://polyhaven.com/a/bark_bluegum) by 
 
 Ground: grass, dirt and mud up close from ["Grass004"](https://ambientcg.com/view?id=Grass004) by ambientCG, and ["Red Dirt Mud 01"](https://polyhaven.com/a/red_dirt_mud_01) by Rob Tuytel and ["Muddy Tracks"](https://polyhaven.com/a/muddy_tracks) by Amal Kumar from Poly Haven; the paint's and kerbs' grain from Poly Haven's ["Concrete Floor Painted"](https://polyhaven.com/a/concrete_floor_painted) by Rob Tuytel; all licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics). Ground heights: Google's Elevation API, AWS Terrain Tiles and OpenStreetMap.
+Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics); the car circuit, the drag strip and the roads round the track traced with [OpenStreetMap](https://www.openstreetmap.org/copyright)'s, (c) OpenStreetMap contributors. Ground heights: Google's Elevation API, AWS Terrain Tiles and OpenStreetMap.
 
 ## Contributing
 

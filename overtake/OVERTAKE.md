@@ -1,5 +1,5 @@
 Title: Techspeed Velopark
-Version: 0.9.1
+Version: 0.10.0
 Tag line: The Techspeed Velopark kart circuit in Nova Santa Rita, Brazil, with 10 layouts and a live start gantry.
 
 ----- paste everything below into the description -----
@@ -8,7 +8,7 @@ Tag line: The Techspeed Velopark kart circuit in Nova Santa Rita, Brazil, with 1
 
 The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts. Ten layouts, from a 227 m kids track to a 2.5 km endurance layout, on the real ground's heights, with the land round it out to the horizon.
 
-[SCREENSHOT: ../docs/screens/ac/1-grid-night.jpg]
+[SCREENSHOT: ../docs/screens/ac/1-start.jpg]
 
 [MEDIA=youtube]BJ1y1BPEJmg[/MEDIA]
 
@@ -47,17 +47,20 @@ The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-
 [*]Start gantry on the 1000 and 1500 start lines, with start lights facing both ways.
 [*]Live board on the gantry with the top 10, kart numbers, lap times and race time.
 [*]Gantry lights stay green during the session, blink yellow under caution and turn red on a black flag.
-[*]Pit building with open garages and a viewing hall, and a solar roof over the centre pits.
+[*]Pit building with open garages, its lettered gables and a viewing hall, and a solar roof over the centre pits.
 [*]Tyre walls placed on the real barrier lines, with pole tyre rings.
 [*]Painted pit box brackets, with two karts per box.
 [*]Each layout closes its unused roads with cones that can be knocked over.
 [*]AI lines and pit lanes on every layout.
 [*]3D grass, rain effects and night lights with Custom Shaders Patch, and trees that sway in the wind.
 [*]The sun, moon and stars where they are over the real track.
+[*]The car circuit, the drag strip, the car parks and the highway beside the kart tracks, as plain asphalt.
 [*]Real grass, dirt and mud up close, with dark mud in the hollows where rain would stand.
 [/LIST]
 
-[SCREENSHOT: ../docs/screens/ac/2-night-overview.jpg]
+[SCREENSHOT: ../docs/screens/ac/2-overview.jpg]
+
+[SCREENSHOT: ../docs/screens/ac/4-night.jpg]
 
 [HEADING=2]Requirements[/HEADING]
 
@@ -75,4 +78,5 @@ Servers need this same version of the track. The Kids layout must be added to th
 [*]Barrier tyre: [URL='https://sketchfab.com/3d-models/tire-44168cfdb8044ea8b242c1734d9cb3f9']"Tire"[/URL] by [URL='https://sketchfab.com/TahirNilin']TahirNilin[/URL], licensed under [URL='http://creativecommons.org/licenses/by/4.0/']CC Attribution 4.0[/URL]. Changes made to the model: reduced to fewer sides with hidden faces removed, rescaled, textures reduced in size, and the colour texture cleaned of dirt and stains.
 [*]Asphalt, pavers, trees, grass, dirt and mud: scans from Poly Haven and ambientCG, licensed under [URL='https://creativecommons.org/publicdomain/zero/1.0/']CC0[/URL] (Aerial Asphalt 01, Brick Pavement 03, Bark Blue gum, Island Tree 01, Tree Small 02, Grass004, Red Dirt Mud 01, Muddy Tracks, Concrete Floor Painted).
 [*]Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics).
+[*]The car circuit and the roads round the track: traced with [URL='https://www.openstreetmap.org/copyright']OpenStreetMap[/URL]'s, (c) OpenStreetMap contributors.
 [/LIST]

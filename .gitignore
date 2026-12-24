@@ -21,3 +21,7 @@ tools/reference/materials/
 # SonarQube's work folder, and Ruff's cache
 .scannerwork/
 .ruff_cache/
+
+# the onboard videos: someone else's footage, kept locally for reference only
+tools/reference/video/*
+!tools/reference/video/README.md

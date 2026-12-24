@@ -1,6 +1,6 @@
 # Techspeed Velopark
 
-Version 0.9.1, by Alberto Wollmann Dietrich.
+Version 0.10.0, by Alberto Wollmann Dietrich.
 
 The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts, for Assetto Corsa and BeamNG.drive.
 
@@ -57,4 +57,4 @@ Trees: the bark from ["Bark Blue gum"](https://polyhaven.com/a/bark_bluegum) by 
 
 Ground: grass, dirt and mud up close from ["Grass004"](https://ambientcg.com/view?id=Grass004) by ambientCG, and ["Red Dirt Mud 01"](https://polyhaven.com/a/red_dirt_mud_01) by Rob Tuytel and ["Muddy Tracks"](https://polyhaven.com/a/muddy_tracks) by Amal Kumar from Poly Haven; the paint's and kerbs' grain from Poly Haven's ["Concrete Floor Painted"](https://polyhaven.com/a/concrete_floor_painted) by Rob Tuytel; all licensed under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics).
+Ground texture: satellite imagery from Google Maps, imagery (c) Google and its providers; the land round the track from Esri World Imagery (Esri, Maxar, Earthstar Geographics); the car circuit, the drag strip and the roads round the track traced with [OpenStreetMap](https://www.openstreetmap.org/copyright)'s, (c) OpenStreetMap contributors.
