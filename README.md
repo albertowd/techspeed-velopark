@@ -6,9 +6,9 @@ The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, for Assetto C
 
 ## Video
 
-[![Techspeed Kart 0.3.0 at Velopark 0.9.0, in Assetto Corsa and BeamNG.drive](https://img.youtube.com/vi/BJ1y1BPEJmg/hqdefault.jpg)](https://youtu.be/BJ1y1BPEJmg)
+[![A Christmas race of 10 karts at Techspeed Velopark 0.10.0, in Assetto Corsa](https://img.youtube.com/vi/A4QKUZ_qicI/hqdefault.jpg)](https://youtu.be/A4QKUZ_qicI)
 
-The Techspeed Kart 0.3.0 at Techspeed Velopark 0.9.0, in Assetto Corsa and BeamNG.drive, [on YouTube](https://youtu.be/BJ1y1BPEJmg).
+A Christmas race of 10 karts at Techspeed Velopark 0.10.0, from the afternoon into the night, in Assetto Corsa, [on YouTube](https://youtu.be/A4QKUZ_qicI).
 
 ## Renders
 

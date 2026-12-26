@@ -10,7 +10,7 @@ The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-
 
 [SCREENSHOT: ../docs/screens/ac/1-start.jpg]
 
-[MEDIA=youtube]BJ1y1BPEJmg[/MEDIA]
+[MEDIA=youtube]A4QKUZ_qicI[/MEDIA]
 
 [HEADING=2]Layouts[/HEADING]
 
